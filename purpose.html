@@ -17,7 +17,7 @@
         --blood: #c8402a;
         --candle: #c4a574;
         --blackletter: "UnifrakturCook", "Old English Text MT", "Luminari", serif;
-        --serif: "IM Fell English", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+        --serif: "IM Fell English", "Iowan Old Style", "Palatino Linotype", Georgia, serif
     }
 
     * {
@@ -64,7 +64,8 @@
         max-width: 46rem;
         margin: 0 auto;
         padding: 0 1.5rem
-    }/* navigation bar */
+    }
+
     header {
         padding: 1.6rem 0
     }
@@ -104,86 +105,20 @@
     nav a[aria-current="page"] {
         color: var(--bone);
         border-bottom-color: var(--blood)
-    }/* home hero */
-    .hero {
-        position: relative;
-        text-align: center;
-        padding: 4.5rem 1.5rem 6rem;
-        overflow: hidden
     }
 
-    .cover {
-        margin: 0 auto 2.6rem;
-        width: min(26rem, 82vw);
-        opacity: 0;
-        animation: rise 3.2s ease-out .3s forwards
-    }
-
-    .cover img {
-        display: block;
-        width: 100%;
-        height: auto;
-        box-shadow: 0 0 90px 6px rgba(200, 64, 42, .2), 0 0 0 1px #3a2a20
-    }
-
-    @keyframes rise {
-        from {
-            opacity: 0;
-            transform:translateY(16px)
-        }
-
-        to {
-            opacity: 1;
-            transform: none
-        }
-    }
-
-    h1 {
-        font-family: var(--blackletter);
-        font-weight: 700;
-        font-size: clamp(3rem, 10vw, 5.6rem);
-        line-height: 1.05;
-        color: var(--bone);
-        text-shadow: 0 0 28px rgba(200, 64, 42, .45)
-    }
-
-    .hero h1 {
-        opacity: 0;
-        animation: rise 2.4s ease-out 1.4s forwards
-    }
-
-    .tag {
-        margin: 1.4rem auto 0;
-        max-width: 34rem;
-        font-style: italic;
-        color: var(--slate);
-        font-size: 1.25rem;
-        opacity: 0;
-        animation: rise 2.4s ease-out 2.2s forwards
-    }
-
-    .byline {
-        margin-top: 1.2rem;
-        font-size: 1rem;
-        color: var(--slate);
-        opacity: 0;
-        animation: rise 2.4s ease-out 2.8s forwards
-    }/* interior page title */
     .page-head {
         text-align: center;
         padding: 3.5rem 1.5rem 3rem
     }
 
-    .page-head h1 {
-        font-size: clamp(2.6rem, 8vw, 4.2rem)
-    }
-
-    .page-head p {
-        margin: 1rem auto 0;
-        max-width: 34rem;
-        font-style: italic;
-        color: var(--slate);
-        font-size: 1.2rem
+    h1 {
+        font-family: var(--blackletter);
+        font-weight: 700;
+        font-size: clamp(2.6rem, 8vw, 4.2rem);
+        line-height: 1.05;
+        color: var(--bone);
+        text-shadow: 0 0 28px rgba(200, 64, 42, .45)
     }
 
     .rule {
@@ -214,28 +149,6 @@
         padding: 4rem 0
     }
 
-    h2 {
-        font-family: var(--blackletter);
-        font-weight: 700;
-        font-size: 2.4rem;
-        color: var(--bone);
-        line-height: 1.15;
-        margin-bottom: 1.4rem
-    }
-
-    h3 {
-        font-family: var(--blackletter);
-        font-weight: 700;
-        font-size: 1.6rem;
-        color: var(--bone);
-        line-height: 1.2;
-        margin: 2.8rem 0 0
-    }
-
-    h3:first-of-type {
-        margin-top: 0
-    }
-
     p + p {
         margin-top: 1.1rem
     }
@@ -262,59 +175,6 @@
     .next {
         margin-top: 2.6rem;
         font-style: italic
-    }/* reading list */
-    .books {
-        list-style: none;
-        margin-top: 1rem;
-        border-top: 1px solid #2e2820
-    }
-
-    .books li {
-        padding: 1.8rem .2rem;
-        border-bottom: 1px solid #2e2820;
-        transition: background .4s
-    }
-
-    .books li:hover {
-        background: linear-gradient(90deg, rgba(200, 64, 42, .16), transparent 70%)
-    }
-
-    .title {
-        display: block;
-        font-family: var(--blackletter);
-        font-size: 1.7rem;
-        line-height: 1.2;
-        color: var(--bone)
-    }
-
-    .by {
-        display: block;
-        margin-top: .15rem;
-        font-style: italic;
-        color: var(--slate);
-        font-size: 1.05rem
-    }
-
-    .books p {
-        font-size: 1.08rem;
-        line-height: 1.65;
-        margin-top: .9rem
-    }
-
-    .books .focus {
-        margin-top: .6rem;
-        color: var(--bone)
-    }
-
-    .books .focus em {
-        color: var(--slate)
-    }
-
-    .cite {
-        margin-top: .9rem;
-        font-size: .9rem;
-        line-height: 1.5;
-        color: var(--slate)
     }
 
     footer {
@@ -330,10 +190,6 @@
             font-size:1.1rem
         }
 
-        .hero {
-            padding-top:3.5rem
-        }
-
         .page-head {
             padding-top: 2.5rem
         }
@@ -343,10 +199,6 @@
         *, *::before, *::after {
             animation: none !important;
             transition: none !important
-        }
-
-        .cover, .hero h1, .tag, .byline {
-            opacity: 1
         }
     }
     </style>
@@ -404,5 +256,6 @@
         <div class="wrap">Created for Ethnic Librarianship. Content genre: Gothic and Gothic horror literature.</div>
     </footer>
 
+    <script src="reading-tools.js" defer></script>
 </body>
 </html>
