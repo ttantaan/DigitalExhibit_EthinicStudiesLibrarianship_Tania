@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web Instructions | The Other Speaks</title>
+    <meta name="description" content="How to explore the exhibition, read the book list, and use the reading options on The Other Speaks.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+    <style>
+    :root {
+        --black: #0c0a08;
+        --ash: #d9cdb4;
+        --bone: #efe5cd;
+        --slate: #a09580;
+        --blood: #c8402a;
+        --candle: #c4a574;
+        --blackletter: "UnifrakturCook", "Old English Text MT", "Luminari", serif;
+        --serif: "IM Fell English", "Iowan Old Style", "Palatino Linotype", Georgia, serif
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0
+    }
+
+    html {
+        scroll-behavior: smooth;
+        background: var(--black)
+    }
+
+    body {
+        background: var(--black);
+        color: var(--ash);
+        font-family: var(--serif);
+        font-size: 1.2rem;
+        line-height: 1.75;
+        min-height: 100vh;
+        overflow-x: hidden
+    }
+
+    a {
+        color: var(--bone);
+        text-decoration: underline;
+        text-decoration-color: var(--blood);
+        text-underline-offset: .28em;
+        text-decoration-thickness: 1px;
+        transition: color .3s, text-decoration-color .3s
+    }
+
+    a:hover, a:focus-visible {
+        color: #fff;
+        text-decoration-color: var(--candle)
+    }
+
+    a:focus-visible {
+        outline: 1px solid var(--candle);
+        outline-offset: 4px
+    }
+
+    .wrap {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: 0 1.5rem
+    }
+
+    header {
+        padding: 1.6rem 0
+    }
+
+    header .wrap {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: .8rem 1.6rem;
+        flex-wrap: wrap
+    }
+
+    .mark {
+        font-family: var(--blackletter);
+        font-size: 1.4rem;
+        text-decoration: none
+    }
+
+    nav {
+        display: flex;
+        gap: 1.6rem;
+        font-style: italic;
+        flex-wrap: wrap
+    }
+
+    nav a {
+        text-decoration: none;
+        color: var(--slate);
+        padding-bottom: .1rem;
+        border-bottom: 1px solid transparent
+    }
+
+    nav a:hover, nav a:focus-visible {
+        color: var(--bone)
+    }
+
+    nav a[aria-current="page"] {
+        color: var(--bone);
+        border-bottom-color: var(--blood)
+    }
+
+    .page-head {
+        text-align: center;
+        padding: 3.5rem 1.5rem 3rem
+    }
+
+    h1 {
+        font-family: var(--blackletter);
+        font-weight: 700;
+        font-size: clamp(2.6rem, 8vw, 4.2rem);
+        line-height: 1.05;
+        color: var(--bone);
+        text-shadow: 0 0 28px rgba(200, 64, 42, .45)
+    }
+
+    .page-head p {
+        margin: 1rem auto 0;
+        max-width: 34rem;
+        font-style: italic;
+        color: var(--slate);
+        font-size: 1.2rem
+    }
+
+    .rule {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin: 0 auto;
+        max-width: 46rem;
+        padding: 0 1.5rem;
+        color: var(--blood)
+    }
+
+    .rule::before, .rule::after {
+        content: "";
+        flex: 1;
+        border-top: 1px solid #43221a;
+        border-bottom: 1px solid #43221a;
+        padding-top: 3px
+    }
+
+    .rule svg {
+        width: 2.4rem;
+        height: auto;
+        flex: none
+    }
+
+    section {
+        padding: 3.5rem 0
+    }
+
+    h2 {
+        font-family: var(--blackletter);
+        font-weight: 700;
+        font-size: 2.2rem;
+        color: var(--bone);
+        line-height: 1.15;
+        margin-bottom: 1.2rem
+    }
+
+    h3 {
+        font-family: var(--blackletter);
+        font-weight: 700;
+        font-size: 1.5rem;
+        color: var(--bone);
+        line-height: 1.2;
+        margin: 2rem 0 .4rem
+    }
+
+    p + p {
+        margin-top: 1.1rem
+    }
+
+    .jump {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: .6rem 1.6rem;
+        font-style: italic;
+        margin-top: 1.4rem
+    }
+
+    .steps {
+        list-style: none;
+        counter-reset: step;
+        margin-top: 1rem;
+        border-top: 1px solid #2e2820
+    }
+
+    .steps li {
+        counter-increment: step;
+        display: grid;
+        grid-template-columns: 2.4rem 1fr;
+        padding: 1.1rem .2rem;
+        border-bottom: 1px solid #2e2820
+    }
+
+    .steps li::before {
+        content: counter(step);
+        font-family: var(--blackletter);
+        font-size: 1.6rem;
+        line-height: 1.3;
+        color: var(--blood)
+    }
+
+    .tips {
+        list-style: none;
+        margin-top: 1rem;
+        border-top: 1px solid #2e2820
+    }
+
+    .tips li {
+        padding: 1rem .2rem;
+        border-bottom: 1px solid #2e2820
+    }
+
+    .tips b {
+        font-weight: 400;
+        color: var(--bone)
+    }
+
+    .demo {
+        display: inline-flex;
+        align-items: center;
+        gap: .35rem;
+        vertical-align: middle;
+        font: 700 1.05rem Georgia, "Times New Roman", serif;
+        color: #efe5cd;
+        background: #120e0a;
+        border: 1px solid var(--blood);
+        padding: .15rem .5rem
+    }
+
+    .demo svg {
+        width: .65rem;
+        height: .65rem
+    }
+
+    .note {
+        margin-top: 1.4rem;
+        padding-left: 1.4rem;
+        border-left: 2px solid var(--blood);
+        font-style: italic;
+        color: var(--bone)
+    }
+
+    footer {
+        padding: 3rem 0 4rem;
+        text-align: center;
+        color: var(--slate);
+        font-style: italic;
+        font-size: 1rem
+    }
+
+    @media (max-width: 700px) {
+        body {
+            font-size:1.1rem
+        }
+
+        .page-head {
+            padding-top: 2.5rem
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+            animation: none !important;
+            transition: none !important
+        }
+    }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="wrap">
+            <a class="mark" href="index.html">The Other Speaks</a>
+            <nav aria-label="Main">
+                <a href="index.html">Home</a>
+                <a href="purpose.html">Statement of purpose</a>
+                <a href="books.html">The books</a>
+                <a href="exhibition.html">Exhibition</a>
+                <a href="web_instructions.html" aria-current="page">How to use this site</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-head">
+            <h1>Web instructions</h1>
+            <p>How to move through the exhibition, read the book list, and change the text to suit you.</p>
+        </div>
+
+        <div class="rule" aria-hidden="true">
+            <svg viewBox="0 0 40 24" fill="currentColor">
+                <path d="M20 2 L24 12 L20 22 L16 12 Z"/>
+                <path d="M0 12 H12 M28 12 H40" stroke="currentColor" fill="none"/>
+            </svg>
+        </div>
+
+        <section>
+            <div class="wrap">
+                <h2>Getting around</h2>
+                <p>The site has four main pages. The menu at the top of every page takes you to each one, and the site name on the left always returns you to the home page.</p>
+                <ul class="tips">
+                    <li>
+                        <b>Home.</b>
+                         A short overview of what is here and a suggested path.
+                    </li>
+                    <li>
+                        <b>Statement of purpose.</b>
+                         The thinking behind the project.
+                    </li>
+                    <li>
+                        <b>The books.</b>
+                         An annotated list of ten contemporary Gothic books.
+                    </li>
+                    <li>
+                        <b>Exhibition.</b>
+                         Twelve paintings in two sections.
+                    </li>
+                </ul>
+                <p>New here? Read the statement of purpose, then the books, then the exhibition. You can also visit them in any order.</p>
+                <ul class="jump">
+                    <li>
+                        <a href="#exhibition">Exploring the exhibition</a>
+                    </li>
+                    <li>
+                        <a href="#books">Reading the book list</a>
+                    </li>
+                    <li>
+                        <a href="#tools">Using the reading options</a>
+                    </li>
+                    <li>
+                        <a href="#help">Keyboard and troubleshooting</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="rule" aria-hidden="true">
+            <svg viewBox="0 0 40 24" fill="currentColor">
+                <path d="M20 2 L24 12 L20 22 L16 12 Z"/>
+                <path d="M0 12 H12 M28 12 H40" stroke="currentColor" fill="none"/>
+            </svg>
+        </div>
+
+        <section id="exhibition">
+            <div class="wrap">
+                <h2>Exploring the exhibition</h2>
+                <p>
+                    The exhibition has two sections. 
+                    <em>The Other Described</em>
+                     shows four canonical Gothic paintings. 
+                    <em>The Other Speaks</em>
+                     shows eight works that answer back, in four groups: Bodies, Institutions, Buried Histories, and Ancestors. Scroll down to move from one section to the next.
+                </p>
+
+                <h3>See which works share an idea</h3>
+                <p>Near the top of the page are three buttons: Racialization, Epistemic violence, and Counter-storytelling. Select one to dim the works that do not connect to it and outline the works that do. A short definition and a count appear beneath the buttons. Select the same button again to clear it.</p>
+
+                <h3>Show one group at a time</h3>
+                <p>In the second section, use the group buttons (All groups, Bodies, Institutions, Buried Histories, Ancestors) to show only the group you want. Choose All groups to see everything again.</p>
+
+                <h3>Look closer at a painting</h3>
+                <ol class="steps">
+                    <li>
+                        <span>Select a painting to open a larger view with its details and description.</span>
+                    </li>
+                    <li>
+                        <span>
+                            Use 
+                            <b>Next</b>
+                             and 
+                            <b>Previous</b>
+                             to move through the paintings that are currently showing.
+                        </span>
+                    </li>
+                    <li>
+                        <span>
+                            Select 
+                            <b>Close</b>
+                            , press Esc, or click outside the box to return to the gallery.
+                        </span>
+                    </li>
+                </ol>
+                <p class="note">Each caption lists the artist, title, date, materials, size, and collection.</p>
+            </div>
+        </section>
+
+        <div class="rule" aria-hidden="true">
+            <svg viewBox="0 0 40 24" fill="currentColor">
+                <path d="M20 2 L24 12 L20 22 L16 12 Z"/>
+                <path d="M0 12 H12 M28 12 H40" stroke="currentColor" fill="none"/>
+            </svg>
+        </div>
+
+        <section id="books">
+            <div class="wrap">
+                <h2>Reading the book list</h2>
+                <p>The list has one audiobook and nine physical books, grouped under those headings. Each entry gives the title, the author, a short summary of how the book connects to Gothic and ethnic studies themes, its focus, and the publication details in the last line.</p>
+                <p>Hover over or tap an entry to highlight it as you read.</p>
+            </div>
+        </section>
+
+        <div class="rule" aria-hidden="true">
+            <svg viewBox="0 0 40 24" fill="currentColor">
+                <path d="M20 2 L24 12 L20 22 L16 12 Z"/>
+                <path d="M0 12 H12 M28 12 H40" stroke="currentColor" fill="none"/>
+            </svg>
+        </div>
+
+        <section id="tools">
+            <div class="wrap">
+                <h2>Using the reading options</h2>
+                <p>
+                    If the default text is hard to read, you can change it. Look for the 
+                    <span class="demo" aria-hidden="true">
+                        Aa 
+                        <svg viewBox="0 0 10 10">
+                            <path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </span>
+                     button in the top right corner of any page. It stays there as you scroll.
+                </p>
+                <ol class="steps">
+                    <li>
+                        <span>
+                            Select the 
+                            <b>Aa</b>
+                             button to open the reading options.
+                        </span>
+                    </li>
+                    <li>
+                        <span>
+                            Under 
+                            <b>Font</b>
+                            , choose Original, Times New Roman, or Dyslexia-friendly.
+                        </span>
+                    </li>
+                    <li>
+                        <span>
+                            Under 
+                            <b>Text size</b>
+                            , choose Normal, Larger, or Largest.
+                        </span>
+                    </li>
+                    <li>
+                        <span>
+                            Check 
+                            <b>Wider letter and line spacing</b>
+                             if the text feels crowded.
+                        </span>
+                    </li>
+                    <li>
+                        <span>Select the button again, press Esc, or click elsewhere to close the menu.</span>
+                    </li>
+                </ol>
+                <ul class="tips">
+                    <li>
+                        <b>Your choices are remembered.</b>
+                         They carry over to the other pages the next time you visit on the same device and browser.
+                    </li>
+                    <li>
+                        <b>The Gothic lettering changes too.</b>
+                         Times New Roman and Dyslexia-friendly replace the decorative headings as well as the body text.
+                    </li>
+                    <li>
+                        <b>The Dyslexia-friendly option</b>
+                         uses a typeface called Lexend, which was designed to make reading easier. Everyone reads differently, so try the options and keep what helps.
+                    </li>
+                    <li>
+                        <b>To start over,</b>
+                         open the menu and select Reset.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="rule" aria-hidden="true">
+            <svg viewBox="0 0 40 24" fill="currentColor">
+                <path d="M20 2 L24 12 L20 22 L16 12 Z"/>
+                <path d="M0 12 H12 M28 12 H40" stroke="currentColor" fill="none"/>
+            </svg>
+        </div>
+
+        <section id="help">
+            <div class="wrap">
+                <h2>Keyboard and troubleshooting</h2>
+                <h3>Using only a keyboard</h3>
+                <ul class="tips">
+                    <li>
+                        <b>Tab</b>
+                         moves to the next link or button, and 
+                        <b>Shift + Tab</b>
+                         moves back.
+                    </li>
+                    <li>
+                        <b>Enter</b>
+                         or 
+                        <b>Space</b>
+                         selects a button, including a painting.
+                    </li>
+                    <li>
+                        In a painting's larger view, the 
+                        <b>left and right arrow keys</b>
+                         move between paintings, and 
+                        <b>Esc</b>
+                         closes it.
+                    </li>
+                    <li>Every painting has a written description of the image for screen readers.</li>
+                </ul>
+                <h3>If something is not working</h3>
+                <ul class="tips">
+                    <li>
+                        <b>The exhibition shows no paintings or the buttons do nothing.</b>
+                         The exhibition and reading options need JavaScript, so make sure it is turned on, then refresh the page.
+                    </li>
+                    <li>
+                        <b>An image is missing.</b>
+                         Refresh the page. If it is still missing, the file may not have loaded, and the caption will still be there.
+                    </li>
+                    <li>
+                        <b>Your text choices disappeared.</b>
+                         They are saved in your browser, so private browsing or clearing your browser data resets them.
+                    </li>
+                </ul>
+                <p class="note">Thank you for visiting.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">Created for Ethnic Librarianship. Content genre: Gothic and Gothic horror literature.</div>
+    </footer>
+
+    <script src="reading-tools.js" defer></script>
+</body>
+</html>
