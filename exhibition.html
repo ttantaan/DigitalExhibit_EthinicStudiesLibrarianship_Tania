@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Exhibition | The Other Speaks</title>
-    <meta name="description" content="Paintings in two sections: The Other Described and The Other Speaks.">
+    <meta name="description" content="Twelve paintings in two sections: The Other Described and The Other Speaks.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
@@ -17,7 +17,7 @@
         --blood: #c8402a;
         --candle: #c4a574;
         --blackletter: "UnifrakturCook", "Old English Text MT", "Luminari", serif;
-        --serif: "IM Fell English", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+        --serif: "IM Fell English", "Iowan Old Style", "Palatino Linotype", Georgia, serif
     }
 
     * {
@@ -45,17 +45,14 @@
         color: var(--bone);
         text-decoration: underline;
         text-decoration-color: var(--blood);
-        text-underline-offset: .28em;
-        text-decoration-thickness: 1px;
-        transition: color .3s, text-decoration-color .3s
+        text-underline-offset: .28em
     }
 
-    a:hover, a:focus-visible {
-        color: #fff;
-        text-decoration-color: var(--candle)
+    a:hover {
+        color: #fff
     }
 
-    a:focus-visible {
+    :focus-visible {
         outline: 1px solid var(--candle);
         outline-offset: 4px
     }
@@ -64,7 +61,12 @@
         max-width: 46rem;
         margin: 0 auto;
         padding: 0 1.5rem
-    }/* navigation bar */
+    }
+
+    .wide {
+        max-width: 62rem
+    }
+
     header {
         padding: 1.6rem 0
     }
@@ -93,105 +95,64 @@
     nav a {
         text-decoration: none;
         color: var(--slate);
-        padding-bottom: .1rem;
         border-bottom: 1px solid transparent
     }
 
-    nav a:hover, nav a:focus-visible {
+    nav a:hover {
         color: var(--bone)
     }
 
     nav a[aria-current="page"] {
         color: var(--bone);
         border-bottom-color: var(--blood)
-    }/* home hero */
-    .hero {
-        position: relative;
-        text-align: center;
-        padding: 4.5rem 1.5rem 6rem;
-        overflow: hidden
     }
 
-    .cover {
-        margin: 0 auto 2.6rem;
-        width: min(26rem, 82vw);
-        opacity: 0;
-        animation: rise 3.2s ease-out .3s forwards
-    }
-
-    .cover img {
-        display: block;
-        width: 100%;
-        height: auto;
-        box-shadow: 0 0 90px 6px rgba(200, 64, 42, .2), 0 0 0 1px #3a2a20
-    }
-
-    @keyframes rise {
-        from {
-            opacity: 0;
-            transform:translateY(16px)
-        }
-
-        to {
-            opacity: 1;
-            transform: none
-        }
+    h1, h2, h3 {
+        font-family: var(--blackletter);
+        font-weight: 700;
+        color: var(--bone);
+        line-height: 1.15
     }
 
     h1 {
-        font-family: var(--blackletter);
-        font-weight: 700;
-        font-size: clamp(3rem, 10vw, 5.6rem);
-        line-height: 1.05;
-        color: var(--bone);
-        text-shadow: 0 0 28px rgba(200, 64, 42, .45)
-    }
-
-    .hero h1 {
-        opacity: 0;
-        animation: rise 2.4s ease-out 1.4s forwards
-    }
-
-    .tag {
-        margin: 1.4rem auto 0;
-        max-width: 34rem;
-        font-style: italic;
-        color: var(--slate);
-        font-size: 1.25rem;
-        opacity: 0;
-        animation: rise 2.4s ease-out 2.2s forwards
-    }
-
-    .byline {
-        margin-top: 1.2rem;
-        font-size: 1rem;
-        color: var(--slate);
-        opacity: 0;
-        animation: rise 2.4s ease-out 2.8s forwards
-    }/* interior page title */
-    .page-head {
+        font-size: clamp(2.6rem, 8vw, 4.2rem);
+        text-shadow: 0 0 28px rgba(200, 64, 42, .45);
         text-align: center;
-        padding: 3.5rem 1.5rem 3rem
+        padding-top: 3rem
     }
 
-    .page-head h1 {
-        font-size: clamp(2.6rem, 8vw, 4.2rem)
+    h2 {
+        font-size: 2.4rem;
+        margin-bottom: 1rem
     }
 
-    .page-head p {
-        margin: 1rem auto 0;
-        max-width: 34rem;
+    h3 {
+        font-size: 1.6rem
+    }
+
+    .sec-label {
+        display: block;
+        font-family: var(--serif);
+        font-weight: 400;
         font-style: italic;
-        color: var(--slate);
-        font-size: 1.2rem
+        font-size: 1.05rem;
+        color: var(--slate)
+    }
+
+    .intro {
+        padding: 2rem 0 3rem
+    }
+
+    .intro p + p {
+        margin-top: 1.1rem
     }
 
     .rule {
         display: flex;
         align-items: center;
         gap: 1rem;
-        margin: 0 auto;
         max-width: 46rem;
+        margin: 0 auto;
         padding: 0 1.5rem;
         color: var(--blood)
     }
@@ -206,185 +167,100 @@
 
     .rule svg {
         width: 2.4rem;
-        height: auto;
         flex: none
     }
 
     section {
-        padding: 4rem 0
+        padding: 3.5rem 0
     }
 
-    h2 {
-        font-family: var(--blackletter);
-        font-weight: 700;
-        font-size: 2.4rem;
-        color: var(--bone);
-        line-height: 1.15;
-        margin-bottom: 1.4rem
-    }
-
-    h3 {
-        font-family: var(--blackletter);
-        font-weight: 700;
-        font-size: 1.6rem;
-        color: var(--bone);
-        line-height: 1.2;
-        margin: 2.8rem 0 0
-    }
-
-    h3:first-of-type {
-        margin-top: 0
-    }
-
-    p + p {
-        margin-top: 1.1rem
-    }
-
-    .drop::first-letter {
-        font-family: var(--blackletter);
-        color: var(--blood);
-        float: left;
-        font-size: 4.6rem;
-        line-height: .82;
-        padding: .35rem .6rem 0 0
-    }
-
-    blockquote {
-        margin: 2.2rem 0 0;
-        padding-left: 1.4rem;
-        border-left: 2px solid var(--blood);
-        font-style: italic;
-        font-size: 1.3rem;
-        color: var(--bone);
-        line-height: 1.6
-    }
-
-    .next {
-        margin-top: 2.6rem;
-        font-style: italic
-    }/* reading list */
-    .books {
-        list-style: none;
-        margin-top: 1rem;
-        border-top: 1px solid #2e2820
-    }
-
-    .books li {
-        padding: 1.8rem .2rem;
-        border-bottom: 1px solid #2e2820;
-        transition: background .4s
-    }
-
-    .books li:hover {
-        background: linear-gradient(90deg, rgba(200, 64, 42, .16), transparent 70%)
-    }
-
-    .title {
-        display: block;
-        font-family: var(--blackletter);
-        font-size: 1.7rem;
-        line-height: 1.2;
-        color: var(--bone)
-    }
-
-    .by {
-        display: block;
-        margin-top: .15rem;
+    .lede {
         font-style: italic;
         color: var(--slate);
-        font-size: 1.05rem
+        max-width: 40rem
     }
 
-    .books p {
-        font-size: 1.08rem;
-        line-height: 1.65;
-        margin-top: .9rem
+    .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .7rem;
+        margin-top: 1.4rem
     }
 
-    .books .focus {
-        margin-top: .6rem;
-        color: var(--bone)
-    }
-
-    .books .focus em {
-        color: var(--slate)
-    }
-
-    .cite {
-        margin-top: .9rem;
-        font-size: .9rem;
-        line-height: 1.5;
-        color: var(--slate)
-    }
-
-    footer {
-        padding: 3rem 0 4rem;
-        text-align: center;
-        color: var(--slate);
-        font-style: italic;
-        font-size: 1rem
-    }
-
-    @media (max-width: 700px) {
-        body {
-            font-size:1.1rem
-        }
-
-        .hero {
-            padding-top:3.5rem
-        }
-
-        .page-head {
-            padding-top: 2.5rem
-        }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-        *, *::before, *::after {
-            animation: none !important;
-            transition: none !important
-        }
-
-        .cover, .hero h1, .tag, .byline {
-            opacity: 1
-        }
-    }/* exhibition gallery */
-    .wide {
-        max-width: 62rem
-    }
-
-    .sec-label {
-        display: block;
-        font-family: var(--serif);
-        font-weight: 400;
-        font-style: italic;
+    .chip {
+        font: inherit;
         font-size: 1.05rem;
+        font-style: italic;
+        background: none;
+        color: var(--ash);
+        border: 1px solid #4a3a2a;
+        padding: .4rem 1.1rem;
+        cursor: pointer;
+        transition: color .3s, border-color .3s, background .3s
+    }
+
+    .chip:hover, .chip[aria-pressed="true"] {
+        color: var(--bone);
+        border-color: var(--blood);
+        background: rgba(200, 64, 42, .16)
+    }
+
+    .status {
+        min-height: 3.4rem;
+        margin-top: 1rem;
+        font-style: italic;
         color: var(--slate);
-        margin-bottom: .2rem
+        font-size: 1.05rem;
+        line-height: 1.55
+    }
+
+    .status b {
+        font-weight: 400;
+        color: var(--bone)
+    }
+
+    .group {
+        margin-top: 3rem
+    }
+
+    .group .lede {
+        margin-top: .3rem;
+        font-size: 1.05rem
     }
 
     .gallery {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
         gap: 3.2rem 2.6rem;
-        margin-top: 2.4rem
+        margin-top: 1.8rem
     }
 
     .piece {
-        margin: 0
+        margin: 0;
+        transition: opacity .4s
+    }
+
+    .piece.dim {
+        opacity: .22
+    }
+
+    .piece.hit .imgbox {
+        border-color: var(--blood)
     }
 
     .imgbox {
         display: flex;
         align-items: center;
         justify-content: center;
+        width: 100%;
         height: 24rem;
         padding: .8rem;
         background: #0a0806;
         border: 1px solid #4a3a2a;
         outline: 1px solid #2a1f16;
         outline-offset: 6px;
-        text-decoration: none
+        cursor: zoom-in;
+        transition: border-color .3s
     }
 
     .imgbox:focus-visible {
@@ -435,15 +311,103 @@
         color: var(--candle)
     }
 
-    @media (max-width: 700px) {
+    .story {
+        margin-top: .9rem;
+        font-size: 1.05rem;
+        line-height: 1.65
+    }
+
+    .ask {
+        margin: 1.8rem 0;
+        padding-left: 1.4rem;
+        border-left: 2px solid var(--blood);
+        font-style: italic;
+        font-size: 1.25rem;
+        color: var(--bone);
+        line-height: 1.6
+    }
+
+    dialog {
+        margin: auto;
+        background: #120e0a;
+        color: var(--ash);
+        border: 1px solid #4a3a2a;
+        width: min(62rem, 94vw);
+        max-height: 92vh;
+        overflow: auto;
+        padding: 1.4rem
+    }
+
+    dialog::backdrop {
+        background: rgba(0, 0, 0, .88)
+    }
+
+    .lb {
+        display: grid;
+        grid-template-columns: 1.25fr 1fr;
+        gap: 1.8rem;
+        align-items: start
+    }
+
+    .lb img {
+        display: block;
+        max-width: 100%;
+        max-height: 76vh;
+        margin: auto;
+        object-fit: contain
+    }
+
+    .lb .note {
+        margin-top: 1.2rem;
+        font-size: 1.08rem;
+        line-height: 1.65
+    }
+
+    .lb .ideas {
+        margin-top: 1rem;
+        font-style: italic;
+        color: var(--slate);
+        font-size: 1rem
+    }
+
+    .bar {
+        display: flex;
+        gap: .7rem;
+        flex-wrap: wrap;
+        margin-top: 1.4rem
+    }
+
+    footer {
+        padding: 3rem 0 4rem;
+        text-align: center;
+        color: var(--slate);
+        font-style: italic;
+        font-size: 1rem
+    }
+
+    @media (max-width: 760px) {
+        body {
+            font-size:1.1rem
+        }
+
+        .lb {
+            grid-template-columns:1fr
+        }
+
         .imgbox {
             height: 20rem
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        * {
+            transition: none !important;
+            scroll-behavior: auto !important
         }
     }
     </style>
 </head>
 <body>
-
     <header>
         <div class="wrap">
             <a class="mark" href="index.html">The Other Speaks</a>
@@ -457,8 +421,13 @@
     </header>
 
     <main>
-        <div class="page-head">
-            <h1>Exhibition</h1>
+        <h1>Exhibition</h1>
+        <div class="wrap intro">
+            <p>The exhibit opens with four canonical Gothic paintings, in which someone else does the describing. It then turns to eight works that answer back, in four groups: Bodies, Institutions, Buried Histories, and Ancestors.</p>
+            <p class="ask">These writers and artists work between the rational and the supernatural, treating ancestors, dreams, and spirits as sources of knowledge. Their work asks a central ethnic studies question: whose epistemologies are treated as evidence, and whose are dismissed as superstition?</p>
+            <p>Three ideas from ethnic studies guide it. Select one to see which works engage it, or select any painting to look closer.</p>
+            <div class="chips" id="ideas" role="group" aria-label="Ethnic studies ideas"></div>
+            <p class="status" id="status" aria-live="polite"></p>
         </div>
 
         <div class="rule" aria-hidden="true">
@@ -474,88 +443,8 @@
                     <span class="sec-label">Section 1</span>
                     The Other Described
                 </h2>
-                <!-- Optional: add an introduction to this section here. -->
-                <div class="gallery">
-                    <figure class="piece">
-                        <a class="imgbox" href="TheNightmare.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of The Nightmare">
-                            <img src="TheNightmare.jpg" alt="A woman in a white gown lies draped backward across a bed, a small dark creature crouching on her chest, while a horse’s head looms through red curtains." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Henry Fuseli</span>
-                            <span class="life">1741 to 1825, Switzerland</span>
-                            <span class="work">
-                                <em>The Nightmare</em>
-                                , 1781
-                            </span>
-                            <span class="meta">Oil on canvas</span>
-                            <span class="meta">
-                                <span class="tbc">[dimensions]</span>
-                            </span>
-                            <span class="meta">
-                                Collection of 
-                                <span class="tbc">[museum; there are many versions. need to pick one]</span>
-                            </span>
-                        </figcaption>
-                    </figure>
-                    <figure class="piece">
-                        <a class="imgbox" href="3rdOfMay.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of The 3rd of May 1808 in Madrid">
-                            <img src="3rdOfMay.jpg" alt="At night, a line of soldiers aims rifles at a group of civilians. A man in a white shirt and yellow trousers raises his arms before the firing squad, and bloodied bodies lie in the foreground." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Francisco Goya</span>
-                            <span class="life">1746 to 1828, Spain</span>
-                            <span class="work">
-                                <em>The 3rd of May 1808 in Madrid</em>
-                                , or “The Executions,” 1814
-                            </span>
-                            <span class="meta">Oil on canvas</span>
-                            <span class="meta">
-                                <span class="tbc">[dimensions]</span>
-                            </span>
-                            <span class="meta">Collection of the Museo Nacional del Prado</span>
-                        </figcaption>
-                    </figure>
-                    <figure class="piece">
-                        <a class="imgbox" href="TheLady.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of The Lady of Shalott">
-                            <img src="TheLady.jpg" alt="A woman in a pale gown lies in a small boat on a still river beneath an amber and red sky, with dark trees along the far bank." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">John Atkinson Grimshaw</span>
-                            <span class="life">1836 to 1893, England</span>
-                            <span class="work">
-                                <em>The Lady of Shalott</em>
-                                , 1878
-                            </span>
-                            <span class="meta">
-                                Oil on 
-                                <span class="tbc">[support]</span>
-                            </span>
-                            <span class="meta">
-                                <span class="tbc">[dimensions]</span>
-                            </span>
-                            <span class="meta">
-                                Collection of 
-                                <span class="tbc">[museum]</span>
-                            </span>
-                        </figcaption>
-                    </figure>
-                    <figure class="piece">
-                        <a class="imgbox" href="LeVisionnaire.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of Le Visionnaire (The Visionary)">
-                            <img src="LeVisionnaire.jpg" alt="A sepia drawing of a man in a long coat who covers his face with one hand while a pale, ghostlike woman stands at a table and holds out a small round object." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Serafino Macchiati</span>
-                            <span class="life">1860 to 1916, Italy</span>
-                            <span class="work">
-                                <em>Le Visionnaire</em>
-                                 (The Visionary), 1904
-                            </span>
-                            <span class="meta">Oil on canvas</span>
-                            <span class="meta">55.0 x 38.5 cm</span>
-                            <span class="meta">Collection of the Musée d’Orsay</span>
-                        </figcaption>
-                    </figure>
-                </div>
+                <p class="lede">The Gothic canon. Here the Other is imagined by someone else.</p>
+                <div class="gallery" id="described"></div>
             </div>
         </section>
 
@@ -572,187 +461,391 @@
                     <span class="sec-label">Section 2</span>
                     The Other Speaks
                 </h2>
-                <!-- Optional: add an introduction to this section here. -->
-                <div class="gallery">
-                    <figure class="piece">
-                        <a class="imgbox" href="TwoFridas.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of The Two Fridas">
-                            <img src="TwoFridas.jpg" alt="Two seated women hold hands under a stormy sky. One wears a white lace dress and the other a blue and brown outfit, and their exposed hearts are joined by a single vein." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Frida Kahlo</span>
-                            <span class="life">1907 to 1954, Mexico</span>
-                            <span class="work">
-                                <em>The Two Fridas</em>
-                                , 1939
-                            </span>
-                            <span class="meta">Oil on canvas</span>
-                            <span class="meta">
-                                <span class="tbc">[dimensions]</span>
-                            </span>
-                            <span class="meta">
-                                Collection of 
-                                <span class="tbc">[museum]</span>
-                            </span>
-                        </figcaption>
-                    </figure>
-                    <figure class="piece">
-                        <a class="imgbox" href="LaVidaYLaMuerte.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of La Vida y la Muerte (Life and Death)">
-                            <img src="LaVidaYLaMuerte.jpg" alt="A large mural of a red mask-like face topped by two hands and flames, with an ear of corn at its center, framed by green serpents against a blue ground." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Francisco Eppens Helguera</span>
-                            <span class="life">
-                                <span class="tbc">[1913 to 1990]</span>
-                                , Mexico
-                            </span>
-                            <span class="work">
-                                <em>La Vida y la Muerte</em>
-                                 (Life and Death), 1953
-                            </span>
-                            <span class="meta">
-                                <span class="tbc">[Medium]</span>
-                            </span>
-                            <span class="meta">
-                                <span class="tbc">[dimensions]</span>
-                            </span>
-                            <span class="meta">
-                                Collection of 
-                                <span class="tbc">[museum]</span>
-                            </span>
-                        </figcaption>
-                    </figure>
-                    <figure class="piece">
-                        <a class="imgbox" href="MardiGrasAuFort.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of Mardi Gras au Fort Dimanche">
-                            <img src="MardiGrasAuFort.jpg" alt="A bride in a white gown stands at the center of a group of figures in black mourning clothes, clerical robes, and a military uniform, in a green room with torn walls and a barred window, inside a heavy gray frame." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Edouard Duval-Carrié</span>
-                            <span class="life">b. 1954, Haiti</span>
-                            <span class="work">
-                                <em>Mardi Gras au Fort Dimanche</em>
-                                , 1992 to 1993
-                            </span>
-                            <span class="meta">Oil on canvas</span>
-                            <span class="meta">59.0625 x 59.0625 in.</span>
-                            <span class="meta">Collection of The Bass</span>
-                        </figcaption>
-                    </figure>
-                    <figure class="piece">
-                        <a class="imgbox" href="FisherRiver.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of The Scream">
-                            <img src="FisherRiver.jpg" alt="Priests, nuns, and red-coated Mounties pull Indigenous children from their mothers in front of a small house under a cloudy sky." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Kent Monkman</span>
-                            <span class="life">
-                                b. 
-                                <span class="tbc">[1965]</span>
-                                , Canada (Fisher River Cree Nation)
-                            </span>
-                            <span class="work">
-                                <em>The Scream</em>
-                                , 2017
-                            </span>
-                            <span class="meta">Acrylic on canvas</span>
-                            <span class="meta">84 x 132 in.</span>
-                            <span class="meta">Collection of the Denver Art Museum</span>
-                        </figcaption>
-                    </figure>
-                    <figure class="piece">
-                        <a class="imgbox" href="Gorta.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of Gorta (previously Burying the Child)">
-                            <img src="Gorta.jpg" alt="Three gaunt, blue-green figures in a barren field. Two bend over a shovel and a bundle while a third crouches beside them." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Lilian Lucy Davidson</span>
-                            <span class="life">1879 to 1954, Ireland</span>
-                            <span class="work">
-                                <em>Gorta</em>
-                                 (previously 
-                                <em>Burying the Child</em>
-                                ), 1946
-                            </span>
-                            <span class="meta">Oil on canvas</span>
-                            <span class="meta">27.5 x 35.5 in.</span>
-                            <span class="meta">Collection of Ireland’s Great Hunger Museum at Quinnipiac University (on loan)</span>
-                        </figcaption>
-                    </figure>
-                    <figure class="piece">
-                        <a class="imgbox" href="BehindTheMyth.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of Behind the Myth of Benevolence">
-                            <img src="BehindTheMyth.jpg" alt="A Black woman in a head wrap looks out from behind a painted canvas that has been pulled aside to reveal a portrait of a white-haired man in dark clothing." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Titus Kaphar</span>
-                            <span class="life">
-                                b. 
-                                <span class="tbc">[1976]</span>
-                                , United States
-                            </span>
-                            <span class="work">
-                                <em>Behind the Myth of Benevolence</em>
-                                , 2014
-                            </span>
-                            <span class="meta">Oil on canvas</span>
-                            <span class="meta">59 x 34 x 7 in.</span>
-                            <span class="meta">
-                                Collection of 
-                                <span class="tbc">[museum or private collection; will need to confirm on kapharstudio.com]</span>
-                            </span>
-                        </figcaption>
-                    </figure>
-                    <figure class="piece">
-                        <a class="imgbox" href="WhereIsMyMother.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of Where Is My Mother">
-                            <img src="WhereIsMyMother.jpg" alt="A cubist painting of a man with tears on his face, surrounded by other tearful faces and angular shapes in orange, green, and red." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Yun Gee</span>
-                            <span class="life">
-                                <span class="tbc">[1906 to 1963]</span>
-                                , China and United States
-                            </span>
-                            <span class="work">
-                                <em>Where Is My Mother</em>
-                                , 
-                                <span class="tbc">[1926 or 1926 to 1927]</span>
-                            </span>
-                            <span class="meta">Oil on canvas</span>
-                            <span class="meta">20.125 x 16 in.</span>
-                            <span class="meta">
-                                Collection of 
-                                <span class="tbc">[museum; will need to confirm on yungee.com]</span>
-                            </span>
-                        </figcaption>
-                    </figure>
-                    <figure class="piece">
-                        <a class="imgbox" href="TheCrone.jpg" target="_blank" rel="noopener" aria-label="Open a larger image of The Crone">
-                            <img src="TheCrone.jpg" alt="A translucent woman in a high-collared top sits in a yellow chair against a green-gray ground, with black hair-like strands falling from above." loading="lazy">
-                        </a>
-                        <figcaption>
-                            <span class="artist">Lien Truong</span>
-                            <span class="life">
-                                b. 
-                                <span class="tbc">[year]</span>
-                                , 
-                                <span class="tbc">[country]</span>
-                            </span>
-                            <span class="work">
-                                <em>The Crone</em>
-                                , 2022
-                            </span>
-                            <span class="meta">Oil, silk and acrylic on canvas</span>
-                            <span class="meta">72 x 72 in.</span>
-                            <span class="meta">
-                                Collection of 
-                                <span class="tbc">[museum or artist; another one to double check. this time on lientruong.com]</span>
-                            </span>
-                        </figcaption>
-                    </figure>
-                </div>
+                <p class="lede">The answering works, made from within the communities the canon once described.</p>
+                <div class="chips" id="groups" role="group" aria-label="Show a group"></div>
+                <div id="speaks"></div>
             </div>
         </section>
+        <noscript>
+            <div class="wrap">
+                <p>This page needs JavaScript to show the paintings.</p>
+            </div>
+        </noscript>
     </main>
+
+    <dialog id="lb" aria-label="Painting details">
+        <div class="lb">
+            <img id="lb-img" src="" alt="">
+            <div>
+                <h3 id="lb-artist"></h3>
+                <p class="life" id="lb-life"></p>
+                <p class="work" id="lb-work"></p>
+                <p class="meta" id="lb-meta"></p>
+                <p class="note" id="lb-note"></p>
+                <p class="ideas" id="lb-ideas"></p>
+                <div class="bar">
+                    <button class="chip" id="lb-prev" type="button">Previous</button>
+                    <button class="chip" id="lb-next" type="button">Next</button>
+                    <button class="chip" id="lb-close" type="button">Close</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
 
     <footer>
         <div class="wrap">Created for Ethnic Librarianship. Content genre: Gothic and Gothic horror literature.</div>
     </footer>
 
+    <script>
+    const IDEAS = {
+        race: ["Racialization", "how fear of difference gets attached to bodies."],
+        epi: ["Epistemic violence", "whose knowledge counts as evidence and whose is dismissed as superstition."],
+        counter: ["Counter-storytelling", "telling the story from within a community to answer the official one."]
+    };
+    const GROUPS = {
+        bodies: ["Bodies", "The Gothic body, narrated from the inside."],
+        institutions: ["Institutions", "When the monsters are the state, the church, and the prison."],
+        buried: ["Buried Histories", "What official stories left out, brought back into view."],
+        ancestors: ["Ancestors", "Memory, family, and the dead who are still present."]
+    };
+    /* Edit works here. Text in [brackets] shows in gold as "to confirm". Tags: race, epi, counter. */
+    const W = [
+    {
+        sec: "d",
+        img: "TheNightmare.jpg",
+        alt: "A woman in a white gown lies draped backward across a bed, a small dark creature crouching on her chest, while a horse’s head looms through red curtains.",
+        artist: "Henry Fuseli",
+        life: "1741 to 1825, Switzerland",
+        title: "The Nightmare",
+        year: "1781",
+        medium: "Oil on canvas",
+        dims: "[dimensions]",
+        coll: "Collection of [museum; there are many versions. need to pick one]",
+        tags: ["race"],
+        note: `The defining Gothic image: a sleeping woman and the creature that invades her room. Painted at the height of the transatlantic slave trade, it has been read as fear of foreign threats projected onto a vulnerable domestic body.`
+    },
+    {
+        sec: "d",
+        img: "3rdOfMay.jpg",
+        alt: "At night, a line of soldiers aims rifles at a group of civilians. A man in a white shirt and yellow trousers raises his arms before the firing squad, and bloodied bodies lie in the foreground.",
+        artist: "Francisco Goya",
+        life: "1746 to 1828, Spain",
+        title: "The 3rd of May 1808 in Madrid",
+        aka: "or “The Executions,”",
+        year: "1814",
+        medium: "Oil on canvas",
+        dims: "[dimensions]",
+        coll: "Collection of the Museo Nacional del Prado",
+        tags: [],
+        note: `An army’s violence against civilians, painted as nocturnal horror. It anticipates how imperial war becomes haunting, a theme taken up in <em>Vampires of El Norte</em>.`
+    },
+    {
+        sec: "d",
+        img: "TheLady.jpg",
+        alt: "A woman in a pale gown lies in a small boat on a still river beneath an amber and red sky, with dark trees along the far bank.",
+        artist: "John Atkinson Grimshaw",
+        life: "1836 to 1893, England",
+        title: "The Lady of Shalott",
+        year: "1878",
+        medium: "Oil on [support]",
+        dims: "[dimensions]",
+        coll: "Collection of [museum]",
+        tags: [],
+        note: `A Gothic-Romantic scene of isolation and death drawn from a literary source. It shows the tradition’s habit of turning a woman’s confinement into spectacle.`
+    },
+    {
+        sec: "d",
+        img: "LeVisionnaire.jpg",
+        alt: "A sepia drawing of a man in a long coat who covers his face with one hand while a pale, ghostlike woman stands at a table and holds out a small round object.",
+        artist: "Serafino Macchiati",
+        life: "1860 to 1916, Italy",
+        title: "Le Visionnaire",
+        aka: "(The Visionary)",
+        year: "1904",
+        medium: "Oil on canvas",
+        dims: "55.0 x 38.5 cm",
+        coll: "Collection of the Musée d’Orsay",
+        tags: ["epi"],
+        note: `A spiritualist vision treated as a private, fascinating experience. It raises the question this exhibit asks of every work: why are some people’s visions called insight, and others’ superstition?`
+    },
+    {
+        sec: "s",
+        group: "bodies",
+        img: "TwoFridas.jpg",
+        alt: "Two seated women hold hands under a stormy sky. One wears a white lace dress and the other a blue and brown outfit, and their exposed hearts are joined by a single vein.",
+        artist: "Frida Kahlo",
+        life: "1907 to 1954, Mexico",
+        title: "The Two Fridas",
+        year: "1939",
+        medium: "Oil on canvas",
+        dims: "[dimensions]",
+        coll: "Collection of [museum]",
+        tags: ["race", "counter"],
+        note: `Open hearts and surgical forceps make medical pain and a divided cultural identity visible from the inside. It pairs with <em>The Possession of Alba Díaz</em>, where possession becomes a metaphor for lost bodily control under colonial and patriarchal rule.`
+    },
+    {
+        sec: "s",
+        group: "bodies",
+        img: "LaVidaYLaMuerte.jpg",
+        alt: "A large mural of a red mask-like face topped by two hands and flames, with an ear of corn at its center, framed by green serpents against a blue ground.",
+        artist: "Francisco Eppens Helguera",
+        life: "[1913 to 1990], Mexico",
+        title: "La Vida y la Muerte",
+        aka: "(Life and Death)",
+        year: "1953",
+        medium: "[Medium]",
+        dims: "[dimensions]",
+        coll: "Collection of [museum]",
+        tags: ["epi", "counter"],
+        note: `Split, dual-faced figures join Catholic and Aztec imagery to suggest that Indigenous cosmology survives beneath imposed religion.`
+    },
+    {
+        sec: "s",
+        group: "institutions",
+        img: "MardiGrasAuFort.jpg",
+        alt: "A bride in a white gown stands at the center of a group of figures in black mourning clothes, clerical robes, and a military uniform, in a green room with torn walls and a barred window, inside a heavy gray frame.",
+        artist: "Edouard Duval-Carrié",
+        life: "b. 1954, Haiti",
+        title: "Mardi Gras au Fort Dimanche",
+        year: "1992 to 1993",
+        medium: "Oil on canvas",
+        dims: "59.0625 x 59.0625 in.",
+        coll: "Collection of The Bass",
+        tags: ["epi", "counter"],
+        note: `The notorious prison of the Duvalier regime becomes a carnival of terror, with Bawon Samdi, the Vodou lord of death, among the rulers. It pairs with <em>The Unworthy</em>.`
+    },
+    {
+        sec: "s",
+        group: "institutions",
+        img: "FisherRiver.jpg",
+        alt: "Priests, nuns, and red-coated Mounties pull Indigenous children from their mothers in front of a small house under a cloudy sky.",
+        artist: "Kent Monkman",
+        life: "b. [1965], Canada (Fisher River Cree Nation)",
+        title: "The Scream",
+        year: "2017",
+        medium: "Acrylic on canvas",
+        dims: "84 x 132 in.",
+        coll: "Collection of the Denver Art Museum",
+        tags: ["race", "counter"],
+        note: `Police, priests, and nuns remove Indigenous children from their parents to send them to residential schools, a history popular narratives often leave out. It pairs with <em>Bad Cree</em>.`
+    },
+    {
+        sec: "s",
+        group: "buried",
+        img: "Gorta.jpg",
+        alt: "Three gaunt, blue-green figures in a barren field. Two bend over a shovel and a bundle while a third crouches beside them.",
+        artist: "Lilian Lucy Davidson",
+        life: "1879 to 1954, Ireland",
+        title: "Gorta",
+        aka: "(previously <em>Burying the Child</em>)",
+        year: "1946",
+        medium: "Oil on canvas",
+        dims: "27.5 x 35.5 in.",
+        coll: "Collection of Ireland’s Great Hunger Museum at Quinnipiac University (on loan)",
+        tags: ["epi", "counter"],
+        note: `Starving figures bury an infant under a dark sky, with no religious comfort offered. Famine appears as a haunting that outlives the event, alongside the displacement in <em>In Your Heart a Devil</em>.`
+    },
+    {
+        sec: "s",
+        group: "buried",
+        img: "BehindTheMyth.jpg",
+        alt: "A Black woman in a head wrap looks out from behind a painted canvas that has been pulled aside to reveal a portrait of a white-haired man in dark clothing.",
+        artist: "Titus Kaphar",
+        life: "b. [1976], United States",
+        title: "Behind the Myth of Benevolence",
+        year: "2014",
+        medium: "Oil on canvas",
+        dims: "59 x 34 x 7 in.",
+        coll: "Collection of [museum or private collection; will need to confirm on kapharstudio.com]",
+        tags: ["race", "counter"],
+        note: `A portrait of Thomas Jefferson is peeled back like a curtain to reveal an enslaved woman behind it: the Gothic hidden figure in the walls of the founding house. It pairs with <em>The Reformatory</em>.`
+    },
+    {
+        sec: "s",
+        group: "ancestors",
+        img: "WhereIsMyMother.jpg",
+        alt: "A cubist painting of a man with tears on his face, surrounded by other tearful faces and angular shapes in orange, green, and red.",
+        artist: "Yun Gee",
+        life: "[1906 to 1963], China and United States",
+        title: "Where Is My Mother",
+        year: "[1926 or 1926 to 1927]",
+        medium: "Oil on canvas",
+        dims: "20.125 x 16 in.",
+        coll: "Collection of [museum; will need to confirm on yungee.com]",
+        tags: ["race"],
+        note: `Jagged, cubist shadows express isolation and grief under U.S. exclusion laws, a historical Asian American parallel to the diasporic strain in <em>God-Disease</em>.`
+    },
+    {
+        sec: "s",
+        group: "ancestors",
+        img: "TheCrone.jpg",
+        alt: "A translucent woman in a high-collared top sits in a yellow chair against a green-gray ground, with black hair-like strands falling from above.",
+        artist: "Lien Truong",
+        life: "b. [year], [country]",
+        title: "The Crone",
+        year: "2022",
+        medium: "Oil, silk and acrylic on canvas",
+        dims: "72 x 72 in.",
+        coll: "Collection of [museum or artist; another one to double check. this time on lientruong.com]",
+        tags: ["counter"],
+        note: `Painted from the only portrait Truong has of a grandmother she never met, kept on the family altar. The ghost is family, and remembering is recovery. It echoes the ancestral ties in <em>She Is a Haunting</em>.`
+    }
+    ];
+
+    /* STORY: write your description for each painting between the quotation marks.
+       Each one appears under its caption, so use it to carry visitors from one work to the next. */
+    const STORY = {
+        "TheNightmare.jpg": "",
+        "3rdOfMay.jpg": "",
+        "TheLady.jpg": "",
+        "LeVisionnaire.jpg": "",
+        "TwoFridas.jpg": "",
+        "LaVidaYLaMuerte.jpg": "",
+        "MardiGrasAuFort.jpg": "",
+        "FisherRiver.jpg": "",
+        "Gorta.jpg": "",
+        "BehindTheMyth.jpg": "",
+        "WhereIsMyMother.jpg": "",
+        "TheCrone.jpg": ""
+    };
+
+    const $ = (s, p=document) => p.querySelector(s);
+    const tbc = s => s.replace(/\[[^\]]*\]/g, m => `<span class="tbc">${m}</span>`);
+    let idea = null,
+        grp = "all",
+        cur = null;
+
+    function figure(w, i) {
+        const f = document.createElement("figure");
+        f.className = "piece";
+        f.dataset.i = i;
+        f.dataset.tags = w.tags.join(" ");
+        f.innerHTML = `<button class="imgbox" type="button" aria-label="Look closer at ${w.title}"><img src="${w.img}" alt="${w.alt}" loading="lazy"></button>
+          <figcaption><span class="artist">${w.artist}</span><span class="life">${tbc(w.life)}</span>
+          <span class="work"><em>${w.title}</em>${w.aka ? " " + w.aka : ""}, ${tbc(w.year)}</span>
+          <span class="meta">${tbc(w.medium)}</span><span class="meta">${tbc(w.dims)}</span><span class="meta">${tbc(w.coll)}</span></figcaption>
+          <p class="story">${STORY[w.img] || '<span class="tbc">[Add description for story flow]</span>'}</p>`;
+        $(".imgbox", f).addEventListener("click", () => openLb(f));
+        return f;
+    }
+
+    /* build gallery */
+    const described = $("#described"),
+        speaks = $("#speaks");
+    W.forEach((w, i) => {
+        if (w.sec === "d")
+            described.append(figure(w, i));
+    });
+    Object.entries(GROUPS).forEach(([k, [name, line]]) => {
+        const g = document.createElement("div");
+        g.className = "group";
+        g.dataset.k = k;
+        g.innerHTML = `<h3>${name}</h3><p class="lede">${line}</p><div class="gallery"></div>`;
+        W.forEach((w, i) => {
+            if (w.group === k)
+                $(".gallery", g).append(figure(w, i));
+        });
+        speaks.append(g);
+    });
+
+    /* chips */
+    function chip(parent, label, on) {
+        const b = document.createElement("button");
+        b.className = "chip";
+        b.type = "button";
+        b.textContent = label;
+        b.setAttribute("aria-pressed", "false");
+        b.addEventListener("click", on);
+        parent.append(b);
+        return b;
+    }
+    const ideaBtns = {},
+        grpBtns = {};
+    Object.entries(IDEAS).forEach(([k, [name]]) => {
+        ideaBtns[k] = chip($("#ideas"), name, () => {
+            idea = idea === k ? null : k;
+            apply();
+        });
+    });
+    grpBtns.all = chip($("#groups"), "All groups", () => {
+        grp = "all";
+        apply();
+    });
+    Object.entries(GROUPS).forEach(([k, [name]]) => {
+        grpBtns[k] = chip($("#groups"), name, () => {
+            grp = k;
+            apply();
+        });
+    });
+
+    function apply() {
+        let n = 0;
+        document.querySelectorAll(".piece").forEach(f => {
+            const on = !idea || f.dataset.tags.split(" ").includes(idea);
+            if (idea && on)
+                n++;
+            f.classList.toggle("dim", !on);
+            f.classList.toggle("hit", !!idea && on);
+        });
+        document.querySelectorAll(".group").forEach(g => {
+            g.hidden = grp !== "all" && g.dataset.k !== grp;
+        });
+        Object.entries(ideaBtns).forEach(([k, b]) => b.setAttribute("aria-pressed", String(k === idea)));
+        Object.entries(grpBtns).forEach(([k, b]) => b.setAttribute("aria-pressed", String(k === grp)));
+        $("#status").innerHTML = idea
+        ? `<b>${IDEAS[idea][0]}:</b> ${IDEAS[idea][1]} ${n} of ${W.length} works engage this idea. Select it again to clear.`
+        : "";
+    }
+    apply();
+
+    /* lightbox */
+    const dlg = $("#lb");
+    const visible = () => [...document.querySelectorAll(".piece")].filter(f => !f.closest("[hidden]"));
+    function fill(f) {
+        const w = W[f.dataset.i];
+        cur = f;
+        $("#lb-img").src = w.img;
+        $("#lb-img").alt = w.alt;
+        $("#lb-artist").textContent = w.artist;
+        $("#lb-life").innerHTML = tbc(w.life);
+        $("#lb-work").innerHTML = `<em>${w.title}</em>${w.aka ? " " + w.aka : ""}, ${tbc(w.year)}`;
+        $("#lb-meta").innerHTML = [w.medium, w.dims, w.coll].map(tbc).join("<br>");
+        $("#lb-note").innerHTML = STORY[w.img] || w.note;
+        $("#lb-ideas").textContent = w.tags.length
+        ? "Ideas: " + w.tags.map(t => IDEAS[t][0]).join(", ")
+        : (w.sec === "d" ? "Here the Other is described by someone else." : "");
+        f.scrollIntoView({
+            block: "nearest"
+        });
+    }
+    function openLb(f) {
+        fill(f);
+        dlg.showModal();
+    }
+    function step(d) {
+        const l = visible(),
+            i = l.indexOf(cur);
+        fill(l[(i + d + l.length) % l.length]);
+    }
+    $("#lb-prev").addEventListener("click", () => step(-1));
+    $("#lb-next").addEventListener("click", () => step(1));
+    $("#lb-close").addEventListener("click", () => dlg.close());
+    dlg.addEventListener("click", e => {
+        if (e.target === dlg)
+            dlg.close();
+    });
+    dlg.addEventListener("keydown", e => {
+        if (e.key === "ArrowLeft")
+            step(-1);
+        if (e.key === "ArrowRight")
+            step(1);
+    });
+    dlg.addEventListener("close", () => {
+        if (cur)
+            $(".imgbox", cur).focus({
+                preventScroll: true
+            });
+    });
+    </script>
 </body>
 </html>
