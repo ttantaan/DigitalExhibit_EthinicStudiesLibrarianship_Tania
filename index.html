@@ -288,6 +288,82 @@
         font-style: italic
     }
 
+    .pairs {
+        --line: color-mix(in srgb, var(--slate) 35%, var(--black));
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 1.6rem;
+        font-size: 1rem;
+        line-height: 1.55
+    }
+
+    .pairs caption {
+        position: absolute;
+        left: -9999px
+    }
+
+    .pairs th {
+        text-align: left;
+        font-family: var(--blackletter);
+        font-weight: 700;
+        font-size: 1.2rem;
+        color: var(--bone);
+        padding: .6rem .9rem .6rem 0;
+        border-bottom: 1px solid var(--line)
+    }
+
+    .pairs td {
+        vertical-align: top;
+        padding: 1rem .9rem 1rem 0;
+        border-bottom: 1px solid var(--line)
+    }
+
+    .pairs .t {
+        display: block;
+        color: var(--bone)
+    }
+
+    .pairs .s {
+        display: block;
+        font-style: italic;
+        color: var(--slate);
+        font-size: .95rem
+    }
+
+    .small {
+        margin-top: 1.4rem;
+        font-style: italic;
+        color: var(--slate);
+        font-size: 1rem
+    }
+
+    @media (max-width: 700px) {
+        .pairs thead {
+            position: absolute;
+            left:-9999px
+        }
+
+        .pairs tr {
+            display: block;
+            padding: 1rem 0;
+            border-bottom:1px solid var(--line)
+        }
+
+        .pairs td {
+            display: block;
+            padding: .25rem 0;
+            border:0
+        }
+
+        .pairs td::before {
+            content: attr(data-label);
+            display: block;
+            font-style: italic;
+            color: var(--slate);
+            font-size: .9rem
+        }
+    }
+
     footer {
         padding: 3rem 0 4rem;
         text-align: center;
@@ -386,6 +462,162 @@
                     <a href="exhibition.html">Enter the exhibition</a>
                     , or 
                     <a href="books.html">go straight to the reading list</a>
+                    .
+                </p>
+            </div>
+        </section>
+        <div class="rule" aria-hidden="true">
+            <svg viewBox="0 0 40 24" fill="currentColor">
+                <path d="M20 2 L24 12 L20 22 L16 12 Z"/>
+                <path d="M0 12 H12 M28 12 H40" stroke="currentColor" fill="none"/>
+            </svg>
+        </div>
+
+        <section id="pairings">
+            <div class="wrap">
+                <h2>Paintings and books in conversation</h2>
+                <p class="lede">Eight paintings in the exhibition are paired with a novel from the reading list. Start with the image and then read the book, or start with the book and see how an artist answers it.</p>
+                <table class="pairs">
+                    <caption>Paintings in the exhibition and the novels they are paired with</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">In the exhibition</th>
+                            <th scope="col">On the reading list</th>
+                            <th scope="col">Why they go together</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="In the exhibition">
+                                <span class="t">
+                                    <em>The 3rd of May 1808 in Madrid</em>
+                                </span>
+                                <span class="s">Francisco Goya · The Other Described</span>
+                            </td>
+                            <td data-label="On the reading list">
+                                <span class="t">
+                                    <em>Vampires of El Norte</em>
+                                </span>
+                                <span class="s">Isabel Cañas</span>
+                            </td>
+                            <td data-label="Why they go together">Both show imperial war as the source of a lasting haunting.</td>
+                        </tr>
+                        <tr>
+                            <td data-label="In the exhibition">
+                                <span class="t">
+                                    <em>The Two Fridas</em>
+                                </span>
+                                <span class="s">Frida Kahlo · Bodies</span>
+                            </td>
+                            <td data-label="On the reading list">
+                                <span class="t">
+                                    <em>The Possession of Alba Díaz</em>
+                                </span>
+                                <span class="s">Isabel Cañas</span>
+                            </td>
+                            <td data-label="Why they go together">Both make the body a site of lost control under colonial and patriarchal power.</td>
+                        </tr>
+                        <tr>
+                            <td data-label="In the exhibition">
+                                <span class="t">
+                                    <em>Mardi Gras au Fort Dimanche</em>
+                                </span>
+                                <span class="s">Edouard Duval-Carrié · Institutions</span>
+                            </td>
+                            <td data-label="On the reading list">
+                                <span class="t">
+                                    <em>The Unworthy</em>
+                                </span>
+                                <span class="s">Agustina María Bazterrica</span>
+                            </td>
+                            <td data-label="Why they go together">Both turn oppressive institutions into horror.</td>
+                        </tr>
+                        <tr>
+                            <td data-label="In the exhibition">
+                                <span class="t">
+                                    <em>The Scream</em>
+                                </span>
+                                <span class="s">Kent Monkman · Institutions</span>
+                            </td>
+                            <td data-label="On the reading list">
+                                <span class="t">
+                                    <em>Bad Cree</em>
+                                </span>
+                                <span class="s">Jessica Johns</span>
+                            </td>
+                            <td data-label="Why they go together">Both bring forward colonial violence against Indigenous people that official stories leave out.</td>
+                        </tr>
+                        <tr>
+                            <td data-label="In the exhibition">
+                                <span class="t">
+                                    <em>Gorta</em>
+                                </span>
+                                <span class="s">Lilian Lucy Davidson · Buried Histories</span>
+                            </td>
+                            <td data-label="On the reading list">
+                                <span class="t">
+                                    <em>In Your Heart a Devil</em>
+                                </span>
+                                <span class="s">Vanessa Santos and Barrie Kreinik</span>
+                            </td>
+                            <td data-label="Why they go together">Both treat displacement as a loss that lingers like a haunting.</td>
+                        </tr>
+                        <tr>
+                            <td data-label="In the exhibition">
+                                <span class="t">
+                                    <em>Behind the Myth of Benevolence</em>
+                                </span>
+                                <span class="s">Titus Kaphar · Buried Histories</span>
+                            </td>
+                            <td data-label="On the reading list">
+                                <span class="t">
+                                    <em>The Reformatory</em>
+                                </span>
+                                <span class="s">Tananarive Due</span>
+                            </td>
+                            <td data-label="Why they go together">Both uncover racial violence hidden behind an official history.</td>
+                        </tr>
+                        <tr>
+                            <td data-label="In the exhibition">
+                                <span class="t">
+                                    <em>Where Is My Mother</em>
+                                </span>
+                                <span class="s">Yun Gee · Ancestors</span>
+                            </td>
+                            <td data-label="On the reading list">
+                                <span class="t">
+                                    <em>God-Disease</em>
+                                </span>
+                                <span class="s">An Chang Joon</span>
+                            </td>
+                            <td data-label="Why they go together">Both express the isolation and divided identity of the diaspora.</td>
+                        </tr>
+                        <tr>
+                            <td data-label="In the exhibition">
+                                <span class="t">
+                                    <em>The Crone</em>
+                                </span>
+                                <span class="s">Lien Truong · Ancestors</span>
+                            </td>
+                            <td data-label="On the reading list">
+                                <span class="t">
+                                    <em>She Is a Haunting</em>
+                                </span>
+                                <span class="s">Trang Thanh Tran</span>
+                            </td>
+                            <td data-label="Why they go together">Both center ancestors and a colonial-era Vietnamese past.</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="small">
+                    Two more books on the list, 
+                    <em>Dazzling</em>
+                     and 
+                    <em>The Creation of Half-Broken People</em>
+                    , stand on their own. See the paintings in 
+                    <a href="exhibition.html">the exhibition</a>
+                     and read the full annotations on 
+                    <a href="books.html">the books page</a>
                     .
                 </p>
             </div>
