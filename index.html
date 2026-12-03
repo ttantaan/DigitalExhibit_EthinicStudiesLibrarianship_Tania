@@ -7,7 +7,7 @@
     <meta name="description" content="An annotated reading list of ten contemporary Gothic novels and an exhibit of twelve paintings, made for a college course on ghost and Gothic literature with ethnic studies.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Grenze+Gotisch:wght@400;700&display=swap" rel="stylesheet">
     <style>
     :root {
         --black: #0c0a08;
@@ -16,7 +16,7 @@
         --slate: #a09580;
         --blood: #c8402a;
         --candle: #c4a574;
-        --blackletter: "UnifrakturCook", "Old English Text MT", "Luminari", serif;
+        --blackletter: "Grenze Gotisch", Georgia, serif;
         --serif: "IM Fell English", "Iowan Old Style", "Palatino Linotype", Georgia, serif
     }
 
@@ -124,7 +124,7 @@
         display: block;
         width: 100%;
         height: auto;
-        box-shadow: 0 0 90px 6px rgba(200, 64, 42, .2), 0 0 0 1px #3a2a20
+        box-shadow: 0 0 0 1px #3a2a20
     }
 
     @keyframes rise {
@@ -145,7 +145,6 @@
         font-size: clamp(3rem, 10vw, 5.6rem);
         line-height: 1.05;
         color: var(--bone);
-        text-shadow: 0 0 28px rgba(200, 64, 42, .45);
         opacity: 0;
         animation: rise 2.4s ease-out 1.4s forwards
     }
@@ -246,8 +245,7 @@
         display: grid;
         grid-template-columns: 2.6rem 1fr;
         padding: 1.8rem .2rem;
-        border-bottom: 1px solid #2e2820;
-        transition: background .4s
+        border-bottom: 1px solid #2e2820
     }
 
     .path li::before {
@@ -256,10 +254,6 @@
         font-size: 1.7rem;
         line-height: 1.2;
         color: var(--blood)
-    }
-
-    .path li:hover {
-        background: linear-gradient(90deg, rgba(200, 64, 42, .16), transparent 70%)
     }
 
     .path .title {
