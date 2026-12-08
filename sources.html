@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Sources | The Other Speaks</title>
-    <meta name="description" content="Sources for the twelve paintings in the exhibition and credits for the title collage.">
+    <meta name="description" content="Credits for the title image and references for the twelve works in the exhibition.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Grenze+Gotisch:wght@400;700&display=swap" rel="stylesheet">
@@ -46,11 +46,14 @@
         text-decoration: underline;
         text-decoration-color: var(--blood);
         text-underline-offset: .28em;
-        overflow-wrap: anywhere
+        text-decoration-thickness: 1px;
+        overflow-wrap: anywhere;
+        transition: color .3s, text-decoration-color .3s
     }
 
     a:hover {
-        color: #fff
+        color: #fff;
+        text-decoration-color: var(--candle)
     }
 
     :focus-visible {
@@ -62,6 +65,10 @@
         max-width: 46rem;
         margin: 0 auto;
         padding: 0 1.5rem
+    }
+
+    .wide {
+        max-width: 62rem
     }
 
     header {
@@ -92,10 +99,11 @@
     nav a {
         text-decoration: none;
         color: var(--slate);
+        padding-bottom: .1rem;
         border-bottom: 1px solid transparent
     }
 
-    nav a:hover {
+    nav a:hover, nav a:focus-visible {
         color: var(--bone)
     }
 
@@ -104,7 +112,7 @@
         border-bottom-color: var(--blood)
     }
 
-    h1, h2 {
+    h1, h2, h3 {
         font-family: var(--blackletter);
         font-weight: 700;
         color: var(--bone);
@@ -114,16 +122,33 @@
     h1 {
         font-size: clamp(2.6rem, 8vw, 4.2rem);
         text-align: center;
-        padding: 3rem 0 2rem
+        padding: 3rem 1.5rem 1rem
+    }
+
+    .sub {
+        text-align: center;
+        font-style: italic;
+        color: var(--slate);
+        padding: 0 1.5rem 2rem
     }
 
     h2 {
-        font-size: 2rem;
-        margin-bottom: 1.2rem
+        font-size: 2.2rem;
+        margin-bottom: .6rem
+    }
+
+    h3 {
+        font-size: 1.5rem;
+        margin: 2.4rem 0 1rem
     }
 
     section {
-        padding: 2rem 0
+        padding: 3rem 0
+    }
+
+    .lede {
+        font-style: italic;
+        color: var(--slate)
     }
 
     .rule {
@@ -149,40 +174,38 @@
         flex: none
     }
 
-    .tbc {
-        color: var(--candle)
+    /* title image */
+    .title-img {
+        margin: 1.8rem auto 0;
+        width: min(26rem, 100%)
     }
 
-    .collage {
-        margin: 0 0 1.8rem
-    }
-
-    .collage img {
+    .title-img img {
         display: block;
         width: 100%;
         height: auto;
-        border: 1px solid #4a3a2a;
-        outline: 1px solid #2a1f16;
-        outline-offset: 6px;
-        background: #0a0806
+        box-shadow: 0 0 0 1px #3a2a20
     }
 
-    .collage figcaption {
-        margin-top: 1.2rem;
+    .title-img figcaption {
+        margin-top: 1rem;
+        text-align: center;
         font-style: italic;
         font-size: 1.02rem;
         color: var(--slate);
         line-height: 1.55
     }
 
-    .thumbs {
+    /* the six source images */
+    .pins {
+        list-style: none;
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 1rem;
-        margin: 0 0 2rem
+        grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+        gap: 2rem 1.4rem;
+        margin-top: 1.4rem
     }
 
-    .thumbs img {
+    .pins img {
         display: block;
         width: 100%;
         aspect-ratio: 3 / 4;
@@ -191,14 +214,29 @@
         background: #0a0806
     }
 
-    ol {
+    .pins .cite {
+        display: block;
+        margin-top: .7rem;
+        font-size: .98rem;
+        line-height: 1.5
+    }
+
+    .pins .n {
+        font-family: var(--blackletter);
+        color: var(--blood);
+        margin-right: .25rem
+    }
+
+    /* reference lists */
+    .refs {
         list-style: none
     }
 
-    ol li {
-        margin-bottom: 1.3rem;
-        padding-left: 2rem;
-        text-indent: -2rem
+    .refs li {
+        padding: 0 0 1.1rem 2rem;
+        text-indent: -2rem;
+        font-size: 1.08rem;
+        line-height: 1.6
     }
 
     footer {
@@ -240,29 +278,50 @@
 
     <main>
         <h1>Sources</h1>
+        <p class="sub">Credits for the title image and references for the exhibition.</p>
+
+        <div class="rule" aria-hidden="true">
+            <svg viewBox="0 0 40 24" fill="currentColor">
+                <path d="M20 2 L24 12 L20 22 L16 12 Z"/>
+                <path d="M0 12 H12 M28 12 H40" stroke="currentColor" fill="none"/>
+            </svg>
+        </div>
 
         <section>
-            <div class="wrap">
+            <div class="wrap wide">
                 <h2>Title image</h2>
-                <figure class="collage">
-                    <img src="title-collage.jpg" alt="A collage assembled from six found images, used as the title image of this site.">
-                    <figcaption>Title collage created by <span class="tbc"> Tania Jimenez </span> in Figma, using six images from Pinterest.</figcaption>
+                <p class="lede">The collage on the home page was made in Figma from the six images below, all found on Pinterest.</p>
+
+                <figure class="title-img">
+                    <img src="gothichomeimage.png" alt="A veiled figure in a pale robe with long black hair stands bowed in a barren landscape beneath a gnarled, cactus-like tree and a red sun. A small chapel with flame shapes on its roof, an arched gateway with distant hooded figures, and a bolt of lightning fill the background.">
+                    <figcaption>Title collage, made in Figma.</figcaption>
                 </figure>
-                <div class="thumbs">
-                    <img src="1_lightning.jpg" alt="White lightning bolts branching down a black ground, in a grainy, sepia-toned print." loading="lazy">
-                    <img src="2_viettemple.jpg" alt="A person on a bicycle rides toward an ornate tiled-roof temple gate in a misty, rain-wet courtyard." loading="lazy">
-                    <img src="3_mexicanbackground.jpg" alt="A grainy sepia photograph of a twisted cactus tree in a dry landscape, with a small chapel in the distance." loading="lazy">
-                    <img src="4_koreanwoman.jpg" alt="A stylized illustration of a figure in a white robe with long black hair, bent forward against a red ground." loading="lazy">
-                    <img src="5_meninthebackground_.jpg" alt="Four figures in long dark coats and wide-brimmed hats walk down a diagonal staircase in grainy black and white." loading="lazy">
-                    <img src="6_redsun.jpg" alt="A red-orange sun hangs over a dark Gothic chapel with a tall spire at dusk." loading="lazy">
-                </div>
-                <ol>
-                    <li>Pinterest. (n.d.). <em>Lightning</em> <a href="https://www.pinterest.com/pin/1060527412250738896/">https://www.pinterest.com/pin/1060527412250738896/</a></li>
-                    <li>Pinterest. (n.d.). <em>Dark aesthetic Vietnam: Temples, mist, and quiet moments</em> <a href="https://www.pinterest.com/pin/723038915213532480/">https://www.pinterest.com/pin/723038915213532480/</a></li>
-                    <li>Pinterest. (n.d.). <em>Mexican landscape</em>  <a href="https://www.pinterest.com/pin/23010648090587600/">https://www.pinterest.com/pin/23010648090587600/</a></li>
-                    <li>Pinterest. (n.d.). <em>Gothic Korean art</em>  <a href="https://www.pinterest.com/pin/944630090604329065/">https://www.pinterest.com/pin/944630090604329065/</a></li>
-                    <li>Pinterest. (n.d.). <em>African gothic</em>  <a href="https://www.pinterest.com/pin/659918151813813373/">https://www.pinterest.com/pin/659918151813813373/</a></li>
-                    <li>Pinterest. (n.d.). <em>Red sun over temple</em>  <a href="https://www.pinterest.com/pin/31243791158858556/">https://www.pinterest.com/pin/31243791158858556/</a></li>
+
+                <ol class="pins">
+                    <li>
+                        <img src="1_lightning.jpg" alt="White lightning bolts branching down a black ground, in a grainy, sepia-toned print." loading="lazy">
+                        <span class="cite"><span class="n">1.</span> Pinterest. (n.d.). <em>Lightning</em> [Image]. <a href="https://www.pinterest.com/pin/1060527412250738896/">Pinterest pin</a></span>
+                    </li>
+                    <li>
+                        <img src="2_viettemple.jpg" alt="A person on a bicycle rides toward an ornate tiled-roof temple gate in a misty, rain-wet courtyard." loading="lazy">
+                        <span class="cite"><span class="n">2.</span> Pinterest. (n.d.). <em>Dark aesthetic Vietnam: Temples, mist, and quiet moments</em> [Image]. <a href="https://www.pinterest.com/pin/723038915213532480/">Pinterest pin</a></span>
+                    </li>
+                    <li>
+                        <img src="3_mexicanbackground.jpg" alt="A grainy sepia photograph of a twisted cactus tree in a dry landscape, with a small chapel in the distance." loading="lazy">
+                        <span class="cite"><span class="n">3.</span> Pinterest. (n.d.). <em>Mexican landscape</em> [Image]. <a href="https://www.pinterest.com/pin/23010648090587600/">Pinterest pin</a></span>
+                    </li>
+                    <li>
+                        <img src="4_koreanwoman.jpg" alt="A stylized illustration of a figure in a white robe with long black hair, bent forward against a red ground." loading="lazy">
+                        <span class="cite"><span class="n">4.</span> Pinterest. (n.d.). <em>Gothic Korean art</em> [Image]. <a href="https://www.pinterest.com/pin/944630090604329065/">Pinterest pin</a></span>
+                    </li>
+                    <li>
+                        <img src="5_meninthebackground_.jpg" alt="Four figures in long dark coats and wide-brimmed hats walk down a diagonal staircase in grainy black and white." loading="lazy">
+                        <span class="cite"><span class="n">5.</span> Pinterest. (n.d.). <em>African gothic</em> [Image]. <a href="https://www.pinterest.com/pin/659918151813813373/">Pinterest pin</a></span>
+                    </li>
+                    <li>
+                        <img src="6_redsun.jpg" alt="A red-orange sun hangs over a dark Gothic chapel with a tall spire at dusk." loading="lazy">
+                        <span class="cite"><span class="n">6.</span> Pinterest. (n.d.). <em>Red sun over temple</em> [Image]. <a href="https://www.pinterest.com/pin/31243791158858556/">Pinterest pin</a></span>
+                    </li>
                 </ol>
             </div>
         </section>
@@ -276,12 +335,18 @@
 
         <section>
             <div class="wrap">
-                <h2>Paintings</h2>
-                <ol>
+                <h2>Exhibition works</h2>
+
+                <h3>The Other Described</h3>
+                <ol class="refs">
                     <li>Fuseli, H. (1781). <em>The Nightmare</em> [Oil on canvas]. Detroit Institute of Arts, Detroit, MI. <a href="https://dia.org/collection/nightmare/45573">https://dia.org/collection/nightmare/45573</a></li>
                     <li>Goya, F. (1814). <em>The 3rd of May 1808 in Madrid, or “The Executions”</em> [Oil on canvas]. Museo Nacional del Prado, Madrid. <a href="https://www.museodelprado.es/en/the-collection/art-work/the-3rd-of-may-1808-in-madrid-or-the-executions/5e177409-2993-4240-97fb-847a02c6496c">https://www.museodelprado.es/en/the-collection/art-work/the-3rd-of-may-1808-in-madrid-or-the-executions/5e177409-2993-4240-97fb-847a02c6496c</a></li>
                     <li>Grimshaw, J. A. (ca. 1875). <em>The Lady of Shalott</em> [Oil on canvas]. Yale Center for British Art, New Haven, CT. <a href="https://collections.britishart.yale.edu/catalog/tms:10596">https://collections.britishart.yale.edu/catalog/tms:10596</a></li>
                     <li>Macchiati, S. (1904). <em>Le Visionnaire (The Visionary)</em> [Oil on canvas]. Musée d’Orsay, Paris.</li>
+                </ol>
+
+                <h3>The Other Speaks</h3>
+                <ol class="refs">
                     <li>Kahlo, F. (1939). <em>The Two Fridas</em> [Oil on canvas]. Museo de Arte Moderno, Mexico City. <a href="https://www.wikiart.org/en/frida-kahlo/the-two-fridas-1939">https://www.wikiart.org/en/frida-kahlo/the-two-fridas-1939</a></li>
                     <li>Eppens Helguera, F. (1953–1954). <em>La vida, la muerte, el mestizaje y los cuatro elementos</em> [Glazed glass mosaic mural]. School of Medicine, Universidad Nacional Autónoma de México, Mexico City. <a href="https://www.facmed.unam.mx/fm/mural/cuerpomural-ingles.htm">https://www.facmed.unam.mx/fm/mural/cuerpomural-ingles.htm</a></li>
                     <li>Duval-Carrié, E. (1992–1993). <em>Mardi Gras au Fort Dimanche</em> [Oil on canvas]. The Bass, Miami Beach, FL. <a href="https://www.open-storage.org/edouard-duval-carrié">https://www.open-storage.org/edouard-duval-carrié</a></li>
@@ -299,6 +364,20 @@
         <div class="wrap">Created for Ethnic Librarianship. Content genre: Gothic and Gothic horror literature.</div>
     </footer>
 
+    <script>
+    /* Keep the nav highlight on Sources only */
+    (function () {
+        var links = document.querySelectorAll('nav[aria-label="Main"] a');
+        function lock() {
+            links.forEach(function (a) {
+                if (a.getAttribute('href') === 'sources.html') a.setAttribute('aria-current', 'page');
+                else a.removeAttribute('aria-current');
+            });
+        }
+        lock();
+        window.addEventListener('load', lock);
+    })();
+    </script>
     <script src="reading-tools.js" defer></script>
 </body>
 </html>
