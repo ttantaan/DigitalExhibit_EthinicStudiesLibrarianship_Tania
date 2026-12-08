@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Exhibition | The Other Speaks</title>
-    <meta name="description" content="Twelve works in two sections: The Other Described and The Other Speaks.">
+    <meta name="description" content="Twelve Gothic paintings, read through an ethnic studies lens, in two sections: The Other Described and The Other Speaks.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Grenze+Gotisch:wght@400;700&display=swap" rel="stylesheet">
@@ -424,20 +424,15 @@
     <main>
         <h1>Exhibition</h1>
         <div class="wrap intro">
-            <p>Ethnic studies begins with a question: who tells the story, and who gets told about? Gothic art has a long answer. It described the Other from the outside, as the foreigner, the contagion, the thing at the window. The Other Speaks reverses that, pairing paintings with contemporary Gothic fiction to show what happens when the people once cast as monsters make the work themselves. The tools of the Gothic stay the same, from the buried secret to the haunted house to the unquiet dead. What changes is who holds the authority to speak.</p>
-            <p>The exhibit opens with four canonical Gothic paintings, in which someone else does the describing. It then turns to eight works that answer back, in four groups: Bodies, Institutions, Buried Histories, and Ancestors.</p>
-            <p class="ask">These writers and artists work between the rational and the supernatural, treating ancestors, dreams, and spirits as sources of knowledge. Their work asks a central ethnic studies question: whose epistemologies are treated as evidence, and whose are dismissed as superstition?</p>
-            <p>Three ideas from ethnic studies guide it. Select one to see which works engage it, or select any painting to look closer. References for every work are on the <a href="sources.html">Sources</a> page.</p>
+            <p>The Gothic has always been a genre about fear of the Other: the foreigner, the contagion, the thing at the window. Read through an ethnic studies lens, that fear is never neutral, because it raises the field’s founding question of who tells the story and who gets told about. This exhibition follows the Gothic as it changes hands, pairing paintings with contemporary Gothic fiction. The genre’s conventions stay the same, from the buried secret to the haunted house to the unquiet dead, but the authority to speak does not.</p>
+            <p>Section 1 presents four canonical Gothic paintings, in which an outsider does the describing. Section 2 turns to eight works made from within the communities the canon once described, in four groups: Bodies, Institutions, Buried Histories, and Ancestors. Many are read alongside a Gothic novel or story collection.</p>
+            <p class="ask">Gothic artists and writers from these communities work between the rational and the supernatural, treating ancestors, dreams, and spirits as sources of knowledge. Their work raises the central question of epistemic violence: whose knowledge counts as evidence, and whose is dismissed as superstition?</p>
+            <p>Three ethnic studies ideas guide the exhibit. Select one to see which works engage it, or select any painting to look closer. References for every work are on the <a href="sources.html">Sources</a> page.</p>
             <div class="chips" id="ideas" role="group" aria-label="Ethnic studies ideas"></div>
             <p class="status" id="status" aria-live="polite"></p>
         </div>
 
-        <div class="rule" aria-hidden="true">
-            <svg viewBox="0 0 40 24" fill="currentColor">
-                <path d="M20 2 L24 12 L20 22 L16 12 Z"/>
-                <path d="M0 12 H12 M28 12 H40" stroke="currentColor" fill="none"/>
-            </svg>
-        </div>
+        <div class="rule" aria-hidden="true"></div>
 
         <section>
             <div class="wrap wide">
@@ -445,17 +440,12 @@
                     <span class="sec-label">Section 1</span>
                     The Other Described
                 </h2>
-                <p class="lede">The Gothic canon. Here the Other is imagined by someone else.</p>
+                <p class="lede">The Gothic canon, in which the Other is imagined by an outsider.</p>
                 <div class="gallery" id="described"></div>
             </div>
         </section>
 
-        <div class="rule" aria-hidden="true">
-            <svg viewBox="0 0 40 24" fill="currentColor">
-                <path d="M20 2 L24 12 L20 22 L16 12 Z"/>
-                <path d="M0 12 H12 M28 12 H40" stroke="currentColor" fill="none"/>
-            </svg>
-        </div>
+        <div class="rule" aria-hidden="true"></div>
 
         <section>
             <div class="wrap wide">
@@ -463,7 +453,7 @@
                     <span class="sec-label">Section 2</span>
                     The Other Speaks
                 </h2>
-                <p class="lede">The answering works, made from within the communities the canon once described.</p>
+                <p class="lede">Gothic works made from within the communities the canon once described.</p>
                 <div class="chips" id="groups" role="group" aria-label="Show a group"></div>
                 <div id="speaks"></div>
             </div>
@@ -496,7 +486,7 @@
     </dialog>
 
     <footer>
-        <div class="wrap">Created for Ethnic Librarianship. Content genre: Gothic and Gothic horror literature.</div>
+        <div class="wrap">Created for Ethnic Librarianship. Content genre: Gothic and Gothic horror literature, read through an ethnic studies lens.</div>
     </footer>
 
     <script>
@@ -511,7 +501,8 @@
         buried: ["Buried Histories", "What official stories left out, brought back into view."],
         ancestors: ["Ancestors", "Memory, family, and the dead who are still present."]
     };
-    /* Edit works here. Text in [brackets] shows in gold as "to confirm". Tags: race, epi, counter. */
+    /* Edit works here. Text in [brackets] shows in gold as "to confirm". Tags: race, epi, counter.
+       Each work's description lives in STORY below. */
     const W = [
     {
         sec: "d",
@@ -524,8 +515,7 @@
         medium: "Oil on canvas",
         dims: "101.6 x 126.7 cm",
         coll: "Collection of the Detroit Institute of Arts",
-        tags: ["race"],
-        note: `The defining Gothic image: a sleeping woman and the creature that invades her room. Painted at the height of the transatlantic slave trade, it has been read as fear of foreign threats projected onto a vulnerable domestic body.`
+        tags: ["race"]
     },
     {
         sec: "d",
@@ -539,8 +529,7 @@
         medium: "Oil on canvas",
         dims: "268 x 347 cm",
         coll: "Collection of the Museo Nacional del Prado",
-        tags: [],
-        note: `An army’s violence against civilians, painted as nocturnal horror. It anticipates how imperial war becomes haunting, a theme taken up in <em>Vampires of El Norte</em>.`
+        tags: []
     },
     {
         sec: "d",
@@ -553,8 +542,7 @@
         medium: "Oil on canvas",
         dims: "61 x 91.4 cm (24 x 36 in.)",
         coll: "Collection of the Yale Center for British Art, Bequest of Pamela Askew",
-        tags: [],
-        note: `A Gothic-Romantic scene of isolation and death drawn from a literary source. It shows the tradition’s habit of turning a woman’s confinement into spectacle.`
+        tags: []
     },
     {
         sec: "d",
@@ -568,8 +556,7 @@
         medium: "Oil on canvas",
         dims: "55.0 x 38.5 cm",
         coll: "Collection of the Musée d’Orsay (RF 1977 428)",
-        tags: ["epi"],
-        note: `A spiritualist vision treated as a private, fascinating experience. It raises the question this exhibit asks of every work: why are some people’s visions called insight, and others’ superstition?`
+        tags: ["epi"]
     },
     {
         sec: "s",
@@ -583,8 +570,7 @@
         medium: "Oil on canvas",
         dims: "173.5 x 173 cm",
         coll: "Collection of the Museo de Arte Moderno, Mexico City",
-        tags: ["race", "counter"],
-        note: `Open hearts and surgical instruments make medical pain and a divided cultural identity visible from the inside. It pairs with <em>The Possession of Alba Díaz</em>, where possession becomes a metaphor for lost bodily control under colonial and patriarchal rule.`
+        tags: ["race", "counter"]
     },
     {
         sec: "s",
@@ -599,8 +585,7 @@
         medium: "Glazed glass mosaic mural",
         dims: "Approx. 20 m high x 18 m at base",
         coll: "School of Medicine, Universidad Nacional Autónoma de México (UNAM), Ciudad Universitaria, Mexico City",
-        tags: ["epi", "counter"],
-        note: `A monumental mural on the west façade of UNAM’s School of Medicine, built around life and death, the four elements, and mestizaje. It sets the cosmology of Mexico’s Indigenous ancestors at the center of a modern national university.`
+        tags: ["epi", "counter"]
     },
     {
         sec: "s",
@@ -614,8 +599,7 @@
         medium: "Oil on canvas",
         dims: "59.0625 x 59.0625 in.",
         coll: "Collection of The Bass",
-        tags: ["epi", "counter"],
-        note: `The notorious prison of the Duvalier regime becomes a carnival of terror, with Bawon Samdi, the Vodou lord of death, among the rulers. It pairs with <em>The Unworthy</em>.`
+        tags: ["epi", "counter"]
     },
     {
         sec: "s",
@@ -629,8 +613,7 @@
         medium: "Acrylic on canvas",
         dims: "84 x 132 in.",
         coll: "Collection of the Denver Art Museum",
-        tags: ["race", "counter"],
-        note: `Police, priests, and nuns remove Indigenous children from their parents to send them to residential schools, a history popular narratives often leave out. It pairs with <em>Bad Cree</em>.`
+        tags: ["race", "counter"]
     },
     {
         sec: "s",
@@ -645,8 +628,7 @@
         medium: "Oil on canvas",
         dims: "27.5 x 35.5 in.",
         coll: "Collection of Ireland’s Great Hunger Museum at Quinnipiac University (on loan)",
-        tags: ["epi", "counter"],
-        note: `Starving figures bury an infant under a dark sky, with no religious comfort offered. Famine appears as a haunting that outlives the event.`
+        tags: ["epi", "counter"]
     },
     {
         sec: "s",
@@ -660,8 +642,7 @@
         medium: "Oil on canvas",
         dims: "59 x 34 x 7 in.",
         coll: "Private collection",
-        tags: ["race", "counter"],
-        note: `A portrait of Thomas Jefferson is peeled back like a curtain to reveal an enslaved woman behind it: the Gothic hidden figure in the walls of the founding house. It pairs with <em>The Reformatory</em>.`
+        tags: ["race", "counter"]
     },
     {
         sec: "s",
@@ -675,8 +656,7 @@
         medium: "Oil on canvas",
         dims: "20.125 x 16 in.",
         coll: "Private collection",
-        tags: ["race"],
-        note: `Jagged, cubist shadows express isolation and grief under U.S. exclusion laws, a historical Asian American parallel to the diasporic strain in <em>God-Disease</em>.`
+        tags: ["race"]
     },
     {
         sec: "s",
@@ -690,8 +670,7 @@
         medium: "Oil, silk and acrylic on canvas",
         dims: "72 x 72 in.",
         coll: "Collection of the Cantor Arts Center at Stanford University",
-        tags: ["counter"],
-        note: `Painted from the only portrait Truong has of a grandmother she never met, kept on the family altar. The ghost is family, and remembering is recovery. It echoes the ancestral ties in <em>She Is a Haunting</em>.`
+        tags: ["counter"]
     }
     ];
 
@@ -699,17 +678,17 @@
        Each one appears under its caption, so use it to carry visitors from one work to the next. */
     const STORY = {
         "TheNightmare.jpg": "A sleeping woman lies helpless as an ape-like incubus crouches on her chest, while a horse’s head looms through the curtains, a visual pun on “nightmare.” Painted in 1781, at the height of the transatlantic slave trade and imperial expansion, the image shows a fear that arrives from outside and takes hold of a vulnerable body, a classic Gothic haunting. It was first shown at the Royal Academy in 1782 and drew great public interest. Here the creature is described and never allowed to speak, and the viewer is invited to ask who gets to be seen as the threat.",
-        "3rdOfMay.jpg": "The painting shows the French army’s retaliation after the Madrid uprising. Instead of glorifying national resistance, Goya paints imperial war as nocturnal horror, a tragic rather than heroic view of violence. The soldiers are faceless, and the lantern-lit killing feels like a nightmare made real. Here the horror is seen by an observer rather than told by the people it happens to. Isabel Cañas’s <em>Vampires of El Norte</em>, set during the Mexican-American War, is its companion read: though it concerns a different war, it also treats imperial war as the source of a lasting haunting.",
-        "TheLady.jpg": "Grimshaw painted this scene around 1875, in the fourth and final part of Tennyson’s poem, when the Lady finds a boat and the stream carries her away. The brown and golden tones are tinged with a green haze, and the trees dissolve into mist. Reeds and lily pads in the foreground bring us almost within reach of the boat, yet the Lady does not acknowledge us. Her hand rests at her breast and her eyes are half closed as she waits for what lies ahead, hemmed in by a narrow boat. Her confinement and death become beautiful spectacle, a Gothic habit of turning women’s suffering into scenery. The woman is admired but never heard, and someone else is doing the describing.",
+        "3rdOfMay.jpg": "The painting shows the French army’s retaliation after the Madrid uprising. Instead of glorifying national resistance, Goya paints imperial war as nocturnal horror, a tragic rather than heroic view of violence. The soldiers are faceless, and the lantern-lit killing feels like a nightmare made real. The horror is witnessed from outside, never narrated by those it falls on. Read it with Isabel Cañas’s <em>Vampires of El Norte</em>, set during the Mexican-American War: though a different war, it also treats imperial war as the source of a lasting haunting.",
+        "TheLady.jpg": "Grimshaw painted this scene around 1875, in the fourth and final part of Tennyson’s poem, when the Lady finds a boat and the stream carries her away. The brown and golden tones are tinged with a green haze, and the trees dissolve into mist. Reeds and lily pads in the foreground bring us almost within reach of the boat, yet the Lady does not acknowledge us. Her hand rests at her breast and her eyes are half closed as she waits for what lies ahead, hemmed in by a narrow boat. Her confinement and death become beautiful spectacle, a Gothic habit of turning women’s suffering into scenery. She is admired but never heard.",
         "LeVisionnaire.jpg": "Macchiati, an Italian-born illustrator who worked for French magazines such as <em>Je sais tout</em>, painted dark scenes of the occult like this one. An image of it ran in the magazine in 1912 as “Une apparition hallucinante,” illustrating an inquiry into the afterlife. Here a spiritual encounter is treated as a private, fascinating thrill, even though Spiritualism often borrowed from non-European practices. It invites us to ask whose visions count as knowledge and whose are dismissed as superstition, a question of epistemic violence. It was shown in <em>The Angel of the Odd: Dark Romanticism from Goya to Max Ernst</em> at the Orsay in 2013, and in the related <em>Dark Romanticism</em> exhibition at the Städel Museum in Frankfurt.",
-        "TwoFridas.jpg": "Painted as Kahlo’s marriage to Rivera was ending, the work shows two Fridas side by side: one in a white European-style lace dress, the other in a traditional Tehuana dress, the kind Rivera loved. Their hearts are exposed and joined. The European Frida has cut her artery with surgical scissors, staining her white skirt, while the Tehuana Frida holds a small portrait of Rivera. Open hearts and surgical instruments make medical pain and a divided mestiza identity visible from the inside, under clouds that suggest doom. Kahlo takes back the Gothic double and the Gothic body, telling the story herself. It was shown in the 1940 International Exhibition of Surrealism in Mexico City, after André Breton had labeled her work surrealist. Mexico’s National Institute of Fine Arts bought it from Kahlo in 1947 and moved it to the Museo de Arte Moderno in 1966. It pairs with Isabel Cañas’s <em>The Possession of Alba Díaz</em>, where the body is likewise a site of lost control under colonial and patriarchal power.",
+        "TwoFridas.jpg": "Painted as Kahlo’s marriage to Rivera was ending, the work shows two Fridas side by side: one in a white European-style lace dress, the other in a traditional Tehuana dress, the kind Rivera loved. Their hearts are exposed and joined. The European Frida has cut her artery with surgical scissors, staining her white skirt, while the Tehuana Frida holds a small portrait of Rivera. Open hearts and surgical instruments make medical pain and a divided mestiza identity visible from the inside, under clouds that suggest doom. Kahlo takes back the Gothic double and the Gothic body, telling the story herself. It was shown in the 1940 International Exhibition of Surrealism in Mexico City, after André Breton had labeled her work surrealist. Mexico’s National Institute of Fine Arts bought it from Kahlo in 1947 and moved it to the Museo de Arte Moderno in 1966. Read it with Isabel Cañas’s <em>The Possession of Alba Díaz</em>, where possession likewise becomes a loss of bodily control under colonial and patriarchal power.",
         "LaVidaYLaMuerte.jpg": "A cosmological vision of life, death, the four elements, and mestizaje, built in concentric circles and framed by a serpent biting its own tail, a symbol of eternity and ancient knowledge that also recalls the rod of Asclepius, the emblem of medicine. At its center is a great head with three faces: an Indigenous mother, a Spanish father, and their mestizo child, who stands for the Mexican nation. Water, with the rain god Tláloc watching over its creatures, marks the beginning of life; Coatlicue carries a great ear of corn on her chest; and above them, hands hold a grain of pollen and a germinating seed. Made of glass mosaic on the west façade of UNAM’s School of Medicine, the mural puts pre-Hispanic cosmology at the heart of a medical school. Indigenous knowledge appears where it has often been excluded, as a living presence rather than a relic, in a counter-story told on the building’s own face.",
-        "MardiGrasAuFort.jpg": "Jean-Claude Duvalier, in a wedding gown, stands at the center of his family inside a torture chamber of Fort Dimanche, the infamous prison where hundreds of Haitians were imprisoned, tortured, and killed under his father, François Duvalier. The scene becomes a carnival of terror. An army general and an archbishop stand among the family, tying the military and the church to the regime, and Bawon Samdi, the Vodou lord of death, stands with his hands around Jean-Claude’s neck, alluding to rumors of his mother’s reputed Vodou initiation. A Vodou spirit becomes the witness, and the monster is the state. The grotesque imagery carries a playfulness and vitality, so that Haitian spiritual tradition answers a dictatorship’s official story. Agustina Bazterrica’s <em>The Unworthy</em> is its companion novel, which also turns an oppressive institution into horror.",
-        "FisherRiver.jpg": "Royal Canadian Mounted Police, priests, and nuns take Indigenous children from their parents to send them to residential schools. The title comes from Munch’s <em>The Scream</em>, and the painting was shown in <em>Shame and Prejudice: A Story of Resilience</em> in 2017. The monsters here are not supernatural: they are the state and the church. Monkman, who is Cree, paints a history that popular accounts often leave out, answering the official story from within the community that lived it. Jessica Johns’s <em>Bad Cree</em>, a Cree author’s novel of grief and inherited trauma, pairs with it.",
-        "Gorta.jpg": "Three gaunt figures bury a child in bare ground beneath a dark sky, with no religious comfort offered. Painted in 1946, a century after the Famine began, the work shows hunger as a haunting that outlived the event. Avery Gordon describes haunting as the way a social violence that is supposedly over still makes itself felt, and here trauma lingers in the landscape long after the burial. The painting was included in <em>Coming Home: Art and the Great Hunger</em> (2018 to 2019), which argues that the trauma and loss of the Famine were long erased from history, and RTÉ’s history of the Famine’s workhouse children, a “lost generation,” is illustrated with it. By mid-1851, children made up 45 percent of the workhouse population.",
-        "BehindTheMyth.jpg": "Rembrandt Peale’s 1800 portrait of Jefferson is pulled back like a curtain to reveal a seated woman behind it. Kaphar says the painting is about Jefferson and Sally Hemings “and yet it is not”: the woman is not simply Hemings but a symbol of the many Black women whose stories were shrouded by the narratives of the founding fathers. She is the hidden figure in the attic of the Gothic house, made literal. By peeling back the official portrait, Kaphar shows whose story was buried beneath the myth of benevolence. Tananarive Due’s <em>The Reformatory</em> is its companion read, uncovering racial violence hidden behind an official history.",
-        "WhereIsMyMother.jpg": "Gee came to San Francisco in 1921 at fifteen, entering illegally on his father’s claim to U.S. citizenship, at a time when U.S. law shut out Chinese immigrants. The painting, tied to a poem he wrote in 1926, shows him weeping beside two Chinese women, while a window frames his mother before a house and a bare tree. Below her, factory buildings, a smokestack, and an ocean liner mark the passage to a new world. Fragmented, Cubist-inspired forms and high-key color express isolation and grief, a kaleidoscope of memory and competing desire in which displacement becomes a haunting. an chang joon’s story collection <em>God-Disease</em> extends these concerns of isolation and divided diasporic identity to the Korean diaspora.",
-        "TheCrone.jpg": "One of three paintings (<em>The Maiden</em>, <em>The Mother</em>, and <em>The Crone</em>) that reimagine old archetypes as three generations of women in Truong’s family, clothed in hand-painted silk. Truong painted her paternal grandmother, whom she never met, from the only picture of her face she has, long kept on the family altar (Bàn Thờ). The grandmother died of tuberculosis when Vietnam was still French Indochina. For Truong, the ghost is family, and remembering is recovery: the ancestor is frozen in concept, present, and unknowable. Trang Thanh Tran’s <em>She Is a Haunting</em> pairs with it, centering ancestors and a colonial-era Vietnamese past."
+        "MardiGrasAuFort.jpg": "Jean-Claude Duvalier, in a wedding gown, stands at the center of his family inside a torture chamber of Fort Dimanche, the infamous prison where hundreds of Haitians were imprisoned, tortured, and killed under his father, François Duvalier. The scene becomes a carnival of terror. An army general and an archbishop stand among the family, tying the military and the church to the regime, and Bawon Samdi, the Vodou lord of death, stands with his hands around Jean-Claude’s neck, alluding to rumors of his mother’s reputed Vodou initiation. A Vodou spirit becomes the witness, and the grotesque imagery carries a vitality that turns Haitian spiritual tradition against the regime’s own account of itself. Read it with Agustina Bazterrica’s <em>The Unworthy</em>, which also turns an oppressive institution into horror.",
+        "FisherRiver.jpg": "Royal Canadian Mounted Police, priests, and nuns take Indigenous children from their parents to send them to residential schools. The title comes from Munch’s <em>The Scream</em>, and the painting was shown in <em>Shame and Prejudice: A Story of Resilience</em> in 2017. The horror here is historical rather than supernatural, and the perpetrators are the state and the church. Monkman, who is Cree, paints what popular accounts often leave out. Read it with Jessica Johns’s <em>Bad Cree</em>, a Cree author’s novel of grief and inherited trauma.",
+        "Gorta.jpg": "Three gaunt figures bury a child in bare ground beneath a dark sky, with no religious comfort offered. Painted in 1946, a century after the Famine began, the work shows hunger as a haunting that outlived the event. Avery Gordon describes haunting as the way a supposedly finished social violence still makes itself felt. The painting was included in <em>Coming Home: Art and the Great Hunger</em> (2018 to 2019), which argues that the trauma and loss of the Famine were long erased from history, and RTÉ’s history of the Famine’s workhouse children, a “lost generation,” is illustrated with it. By mid-1851, children made up 45 percent of the workhouse population.",
+        "BehindTheMyth.jpg": "Rembrandt Peale’s 1800 portrait of Jefferson is pulled back like a curtain to reveal a seated woman behind it. Kaphar says the painting is about Jefferson and Sally Hemings “and yet it is not”: the woman is not simply Hemings but a symbol of the many Black women whose stories were shrouded by the narratives of the founding fathers. She is the hidden figure in the attic of the Gothic house, made literal. Peeling back the portrait shows whose story was buried beneath the myth of benevolence. Read it with Tananarive Due’s <em>The Reformatory</em>, which uncovers racial violence hidden behind an official history.",
+        "WhereIsMyMother.jpg": "Gee came to San Francisco in 1921 at fifteen, entering illegally on his father’s claim to U.S. citizenship, at a time when U.S. law shut out Chinese immigrants. The painting, tied to a poem he wrote in 1926, shows him weeping beside two Chinese women, while a window frames his mother before a house and a bare tree. Below her, factory buildings, a smokestack, and an ocean liner mark the passage to a new world. Fragmented, Cubist-inspired forms and high-key color express isolation and grief, a kaleidoscope of memory and competing desire in which displacement becomes a haunting. Read it with an chang joon’s story collection <em>God-Disease</em>, which carries these concerns of isolation and divided diasporic identity into the Korean diaspora.",
+        "TheCrone.jpg": "One of three paintings (<em>The Maiden</em>, <em>The Mother</em>, and <em>The Crone</em>) that reimagine old archetypes as three generations of women in Truong’s family, clothed in hand-painted silk. Truong painted her paternal grandmother, whom she never met, from the only picture of her face she has, long kept on the family altar (Bàn Thờ). The grandmother died of tuberculosis when Vietnam was still French Indochina. For Truong, the ghost is family, and remembering is recovery: the ancestor is frozen in concept, present, and unknowable. Read it with Trang Thanh Tran’s <em>She Is a Haunting</em>, which centers ancestors and a colonial-era Vietnamese past."
     };
 
     /* ids of each work's reference on sources.html */
@@ -733,6 +712,11 @@
     let idea = null,
         grp = "all",
         cur = null;
+
+    /* decorative dividers, built once */
+    document.querySelectorAll(".rule").forEach(r => {
+        r.innerHTML = `<svg viewBox="0 0 40 24" fill="currentColor"><path d="M20 2 L24 12 L20 22 L16 12 Z"/><path d="M0 12 H12 M28 12 H40" stroke="currentColor" fill="none"/></svg>`;
+    });
 
     function figure(w, i) {
         const f = document.createElement("figure");
@@ -830,7 +814,7 @@
         $("#lb-life").innerHTML = tbc(w.life);
         $("#lb-work").innerHTML = `<em>${w.title}</em>${w.aka ? " " + w.aka : ""}, ${tbc(w.year)}`;
         $("#lb-meta").innerHTML = [w.medium, w.dims, w.coll].map(tbc).join("<br>");
-        $("#lb-note").innerHTML = STORY[w.img] || w.note;
+        $("#lb-note").innerHTML = STORY[w.img] || "";
         $("#lb-ideas").textContent = w.tags.length
         ? "Ideas: " + w.tags.map(t => IDEAS[t][0]).join(", ")
         : (w.sec === "d" ? "Here the Other is described by someone else." : "");
