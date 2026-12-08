@@ -107,6 +107,58 @@
         border-bottom-color: var(--blood)
     }
 
+    /* left-side guide to the sections on this page */
+    .side {
+        display: none
+    }
+
+    @media (min-width: 1250px) {
+        .side {
+            display: block;
+            position: fixed;
+            top: 8rem;
+            left: max(1.5rem, calc((100vw - 46rem) / 2 - 15rem));
+            width: 13rem;
+            z-index: 5
+        }
+
+        .side-label {
+            font-style: italic;
+            font-size: .95rem;
+            color: var(--slate);
+            margin-bottom: .8rem
+        }
+
+        .side ul {
+            list-style: none
+        }
+
+        .side li + li {
+            margin-top: .4rem
+        }
+
+        .side a {
+            display: block;
+            padding: .35rem 0 .35rem .9rem;
+            border-left: 2px solid #3a2a20;
+            font-family: var(--blackletter);
+            font-size: 1.15rem;
+            line-height: 1.25;
+            text-decoration: none;
+            color: var(--slate);
+            transition: color .3s, border-color .3s
+        }
+
+        .side a:hover, .side a:focus-visible {
+            color: var(--bone)
+        }
+
+        .side a[aria-current="true"] {
+            color: var(--bone);
+            border-left-color: var(--blood)
+        }
+    }
+
     .hero {
         text-align: center;
         padding: 4.5rem 1.5rem 5rem;
@@ -193,7 +245,8 @@
     }
 
     section {
-        padding: 4rem 0
+        padding: 4rem 0;
+        scroll-margin-top: 1rem
     }
 
     h2 {
@@ -414,6 +467,14 @@
         </div>
     </header>
 
+    <aside class="side" aria-label="On this page">
+        <p class="side-label">On this page</p>
+        <ul>
+            <li><a href="#find">What you will find here</a></li>
+            <li><a href="#pairings">Paintings and books in conversation</a></li>
+        </ul>
+    </aside>
+
     <main>
         <div class="hero">
             <figure class="cover">
@@ -431,7 +492,7 @@
             </svg>
         </div>
 
-        <section>
+        <section id="find">
             <div class="wrap">
                 <h2>What you will find here</h2>
                 <p class="lede">A reading list and a gallery, built for students of ghost and Gothic literature and meant to be used together. Here is a suggested path.</p>
@@ -629,6 +690,35 @@
         <div class="wrap">Created for Ethnic Librarianship. Content genre: Gothic and Gothic horror literature.</div>
     </footer>
 
+    <script>
+    /* Keep the nav highlight on Home only (this is index.html), even if another script changes it */
+    (function () {
+        var links = document.querySelectorAll('nav[aria-label="Main"] a');
+        function lockHome() {
+            links.forEach(function (a) {
+                if (a.getAttribute('href') === 'index.html') a.setAttribute('aria-current', 'page');
+                else a.removeAttribute('aria-current');
+            });
+        }
+        lockHome();
+        window.addEventListener('load', lockHome);
+
+        /* Highlight the matching item in the left-side guide as you scroll */
+        var side = document.querySelectorAll('.side a');
+        if ('IntersectionObserver' in window && side.length) {
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) {
+                    if (!e.isIntersecting) return;
+                    side.forEach(function (a) {
+                        if (a.getAttribute('href') === '#' + e.target.id) a.setAttribute('aria-current', 'true');
+                        else a.removeAttribute('aria-current');
+                    });
+                });
+            }, { rootMargin: '-35% 0px -55% 0px' });
+            document.querySelectorAll('#find, #pairings').forEach(function (s) { io.observe(s); });
+        }
+    })();
+    </script>
     <script src="reading-tools.js" defer></script>
 </body>
 </html>
